@@ -1,0 +1,69 @@
+/* PROPOSAL ONLY. Loaded after the original styles in the isolated preview.
+   No palette, font family, radius, hero, navigation, route or scoring changes. */
+.preview-refined .tdetail-layout { align-items: start; }
+.preview-refined .tdetail-topgrid { align-items: start; grid-template-columns: minmax(0,1.62fr) minmax(0,1fr); }
+.preview-refined .tdetail-prize { min-height: 140px; }
+.preview-refined .tdetail-info-grid { grid-auto-rows: auto; align-items: start; }
+.preview-refined .tdetail-info-grid > .tdetail-panel { height: auto; min-height: 0; }
+.preview-refined .tdetail-venue-card__body { min-height: 0; flex: none; }
+.preview-refined .tdetail-venue-card__carousel { flex: none; }
+.preview-refined .tdetail-venue-card__carousel > ul { height: auto; }
+.preview-refined .tdetail-content .tdetail-panel:not(.tdetail-prize) { padding: 16px; }
+.preview-refined .tdetail-panel dl > div {
+  display: grid; grid-template-columns: minmax(0,.9fr) minmax(0,1.1fr);
+  align-items: baseline; gap: 8px; padding-block: 7px;
+}
+.preview-refined .tdetail-panel dt,.preview-refined .tdetail-panel dd { min-width: 0; overflow-wrap: anywhere; line-height: 1.4; }
+.preview-refined .tdetail-panel dd { text-align: end; font-variant-numeric: tabular-nums; }
+.preview-refined .tdetail-schedule-facts dl { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: 24px; }
+.preview-refined .tdetail-resources { display: grid; gap: 8px; }
+.preview-refined .tdetail-resources a,.preview-refined .tdetail-resources span { min-width: 0; overflow-wrap: anywhere; }
+.preview-refined .tdetail-resources h2 { margin-bottom: 4px; }
+.preview-refined .tdetail-terminal-results strong { overflow-wrap: anywhere; }
+.preview-refined .tpublic-panel { padding: 16px; }
+.preview-refined .tpublic-match { padding: 12px; }
+.preview-refined .tpublic-match__players { margin-block: 10px; }
+.preview-refined .tpublic-match__details:empty { display: none; }
+.preview-refined .tpublic-player__identity a { overflow: visible; white-space: normal; overflow-wrap: anywhere; }
+.preview-refined .tpublic-schedule time,.preview-refined .tpublic-schedule strong,.preview-refined .tpublic-schedule__winner { overflow-wrap: anywhere; }
+.preview-refined .tpublic-schedule time { font-variant-numeric: tabular-nums; }
+
+/* Keep the exact four/two/one-column League placements; remove fixed track heights
+   and nested clipping. A taller real value expands its existing row. */
+.preview-refined .ld-page .ld-overview { grid-template-rows: none; grid-auto-rows: auto; align-items: start; }
+.preview-refined .ld-page .ld-overview .ld-panel,
+.preview-refined .ld-page .ld-overview__support-cell { height: auto; min-height: 0; max-height: none; align-self: start; }
+.preview-refined .ld-page .ld-overview .ld-overview__card-body { max-height: none; height: auto; overflow: visible; }
+.preview-refined .ld-page .ld-overview .ld-info-list { max-height: none; overflow: visible; }
+.preview-refined .ld-page .ld-overview .ld-info-list > div { min-width: 0; gap: 8px; padding-block: 6px; }
+.preview-refined .ld-page .ld-overview .ld-info-list dt,
+.preview-refined .ld-page .ld-overview .ld-info-list dd { min-width: 0; overflow-wrap: anywhere; }
+.preview-refined .ld-data-table th,.preview-refined .ld-data-table td { font-variant-numeric: tabular-nums; }
+.preview-refined .ld-data-player > span:last-child { white-space: normal; overflow-wrap: anywhere; }
+.preview-refined .ld-fixture { padding: 12px; }
+.preview-refined .ld-fixture__players strong { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+
+/* Keep organizer shell, round navigation, summary/sidebar, actions and 25-row
+   pagination. Bound only the long repeated progress list; every round remains. */
+.preview-refined .org-league-round-progress { max-height: 280px; overflow-y: auto; scrollbar-width: thin; }
+.preview-refined .org-league-round-progress:focus-visible { outline: 2px solid var(--color-accent); }
+.preview-refined .org-league-fixture-players { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 4px 8px; }
+.preview-refined .org-league-fixture-players > strong:first-child { grid-row: 1 / span 3; align-self: center; }
+.preview-refined .org-league-fixture-players > small { grid-column: 2; }
+.preview-refined .org-league-fixture-players > strong { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+.preview-refined .org-league-match-table td { padding-block: 10px; vertical-align: middle; font-variant-numeric: tabular-nums; }
+.preview-refined .org-league-match-table .org-match-actions-cell { white-space: normal; }
+.preview-refined .org-league-match-table .org-match-action { margin-block: 3px; }
+.preview-refined .org-league-standings-table td { font-variant-numeric: tabular-nums; }
+.preview-refined .org-league-standings-table .org-person strong { white-space: normal; overflow-wrap: anywhere; }
+
+@media(max-width:700px) {
+  .preview-refined .tdetail-topgrid { grid-template-columns: 1fr; }
+  .preview-refined .tdetail-schedule-facts dl { grid-template-columns: 1fr; }
+}
+@media(max-width:680px) {
+  .preview-refined .tdetail-hero h1,.preview-refined .ld-hero h1 { overflow-wrap: anywhere; }
+  .preview-refined .tdetail-terminal-results { grid-template-columns: 1fr; }
+  .preview-refined .tpublic-match__players { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); }
+  .preview-refined .org-league-round-progress { max-height: 200px; }
+}

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">London Masters Open 2026</title>
+  <desc id="desc">A dramatic twilight view of the London skyline beside the River Thames, with a billiards ball in the foreground.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#111c3a"/>
+      <stop offset=".46" stop-color="#4b3154"/>
+      <stop offset=".72" stop-color="#e17a48"/>
+      <stop offset="1" stop-color="#171a27"/>
+    </linearGradient>
+    <linearGradient id="river" x2="0" y2="1">
+      <stop stop-color="#223a52"/>
+      <stop offset=".55" stop-color="#102437"/>
+      <stop offset="1" stop-color="#08131f"/>
+    </linearGradient>
+    <linearGradient id="glow" x2="0" y2="1">
+      <stop stop-color="#ffbc5c" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#ffbc5c" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="ball" cx=".32" cy=".22" r=".8">
+      <stop stop-color="#fff"/>
+      <stop offset=".38" stop-color="#e8e7e0"/>
+      <stop offset=".76" stop-color="#a8a9ac"/>
+      <stop offset="1" stop-color="#5b626c"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1200" height="560" fill="url(#sky)"/>
+  <ellipse cx="480" cy="350" rx="310" ry="110" fill="#ffb85e" opacity=".28" filter="url(#blur)"/>
+  <path d="M0 336 52 319 81 332 128 299 173 330 208 289 240 321 287 281 320 316 355 279 390 320 426 280 459 326 494 294 535 325 582 283 619 321 658 275 699 324 734 290 777 322 819 282 856 322 896 292 941 324 979 282 1018 320 1060 290 1101 328 1144 300 1200 329v93H0Z" fill="#272536"/>
+  <g fill="#121b2a">
+    <path d="M0 297h62v142H0zM49 273h45v166H49zM99 309h54v130H99zM139 268h48v171h-48zM181 290h69v149h-69zM229 250h54v189h-54zM273 301h65v138h-65zM323 266h56v173h-56zM368 288h74v151h-74zM424 249h51v190h-51zM465 294h72v145h-72zM518 270h54v169h-54zM563 300h70v139h-70zM617 262h57v177h-57zM662 292h70v147h-70zM718 270h55v169h-55zM763 303h78v136h-78zM825 269h55v170h-55zM869 295h72v144h-72zM925 259h60v180h-60zM972 297h66v142h-66zM1022 272h62v167h-62zM1070 303h79v136h-79zM1130 278h70v161h-70z"/>
+    <path d="M0 330h1200v122H0z" fill="#111926"/>
+  </g>
+  <!-- Big Ben and the Palace of Westminster -->
+  <g fill="#101a28" stroke="#d98c54" stroke-opacity=".42" stroke-width="2">
+    <path d="M260 359V195l12-12 5-39 15-21 15 21 5 39 12 12v164h-20V233h-24v126Z"/>
+    <path d="M276 164h32M282 138h22M289 113h8M283 196h22v26h-22z"/>
+    <circle cx="294" cy="209" r="10" fill="#e6bd75" stroke="none"/>
+    <path d="M116 359v-65l12-20 12 20v65M139 359V277l12-20 12 20v82M337 359v-78l13-19 13 19v78M363 359v-59l13-20 13 20v59"/>
+    <path d="M106 294h290M251 359h166"/>
+  </g>
+  <!-- London Eye -->
+  <g fill="none" stroke="#121b29" stroke-width="7">
+    <circle cx="895" cy="299" r="93"/>
+    <path d="M895 206v186M802 299h186M829 233l132 132M961 233 829 365M895 392v45m-35 0h70"/>
+  </g>
+  <g fill="#f4bd70" opacity=".8">
+    <circle cx="895" cy="206" r="3"/><circle cx="941" cy="218" r="3"/><circle cx="974" cy="253" r="3"/>
+    <circle cx="988" cy="299" r="3"/><circle cx="974" cy="345" r="3"/><circle cx="941" cy="380" r="3"/>
+    <circle cx="895" cy="392" r="3"/><circle cx="849" cy="380" r="3"/><circle cx="816" cy="345" r="3"/>
+    <circle cx="802" cy="299" r="3"/><circle cx="816" cy="253" r="3"/><circle cx="849" cy="218" r="3"/>
+  </g>
+  <!-- Thames and reflected city lights -->
+  <path d="M0 405c191-23 330 14 502-2 195-18 352 15 698-5v162H0Z" fill="url(#river)"/>
+  <g fill="url(#glow)" opacity=".7">
+    <path d="M286 372h5v111h-5zM293 376h3v79h-3zM888 390h5v106h-5zM900 391h3v70h-3zM143 374h4v65h-4zM376 378h4v94h-4z"/>
+  </g>
+  <g fill="none" stroke="#f2a15b" stroke-opacity=".32" stroke-width="2">
+    <path d="M0 452c205-8 280 13 452 2s312-9 455 3 196-9 293-2M0 492c137 4 256-9 382 4s243-4 365 5 292-2 453-6M85 531c141-8 227 10 351 3s244-3 347 6 231-4 328-6"/>
+  </g>
+  <!-- Night lights -->
+  <g fill="#ffd487">
+    <circle cx="112" cy="329" r="2.7"/><circle cx="168" cy="318" r="2.5"/><circle cx="218" cy="336" r="2.4"/>
+    <circle cx="401" cy="323" r="2.8"/><circle cx="462" cy="336" r="2.4"/><circle cx="536" cy="321" r="2.8"/>
+    <circle cx="647" cy="324" r="2.6"/><circle cx="730" cy="330" r="2.5"/><circle cx="1043" cy="333" r="2.7"/>
+  </g>
+  <rect width="1200" height="560" fill="url(#sky)" opacity=".14"/>
+  <rect width="1200" height="560" fill="#05101b" opacity=".18"/>
+  <path d="M0 0h1200v560H0z" fill="none" stroke="#070d14" stroke-opacity=".22" stroke-width="24"/>
+  <!-- Cue ball in the foreground -->
+  <ellipse cx="1025" cy="508" rx="103" ry="28" fill="#02070d" opacity=".48"/>
+  <circle cx="1025" cy="468" r="59" fill="url(#ball)"/>
+  <ellipse cx="1007" cy="446" rx="19" ry="10" fill="#fff" opacity=".82"/>
+  <circle cx="1045" cy="485" r="10" fill="#fff" opacity=".18"/>
+  <path d="m1114 539 56-123" stroke="#d7b782" stroke-width="8" stroke-linecap="round" opacity=".88"/>
+  <path d="m1113 540 55-121" stroke="#fff0cf" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+  <rect x="78" y="436" width="610" height="91" rx="4" fill="#06111c" opacity=".62"/>
+  <text x="105" y="481" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="800" letter-spacing="2">LONDON</text>
+  <text x="107" y="516" fill="#f4c15d" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="4">MASTERS OPEN 2026</text>
+</svg>

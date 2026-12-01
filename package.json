@@ -1,0 +1,29 @@
+{
+  "name": "cueboard-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --configLoader runner",
+    "preview": "vite preview",
+    "test:auth": "node --test src/store/modules/auth.test.js src/services/api/client.test.js src/services/adminImpersonationHandoffReceiver.test.js src/services/googleAuth.test.js src/services/facebookAuth.test.js",
+    "test:notifications": "node --test src/store/modules/notifications.test.js src/services/modules/notifications.service.test.js src/utils/notifications.test.js",
+    "test:registrations": "node --test src/services/modules/registrations.service.test.js src/constants/registrationStatuses.test.js",
+    "test:league": "node --test src/store/modules/leagueManagement.test.js src/utils/leagueFixtures.test.js src/utils/organizerCompetitionRoutes.test.js src/utils/knownCounts.test.js"
+  },
+  "dependencies": {
+    "laravel-echo": "^2.6.1",
+    "pusher-js": "^8.6.0",
+    "qrcode": "^1.5.4",
+    "sweetalert2": "^11.26.25",
+    "vue": "^3.5.41",
+    "vue-i18n": "^11.4.12",
+    "vue-router": "^4.6.4",
+    "vuex": "^4.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.8",
+    "vite": "^8.2.2"
+  }
+}

@@ -1,0 +1,143 @@
+.as-page { overflow-x: clip; background: var(--bg-base); color: var(--text-primary); }
+.as-shell { width: min(1136px, calc(100% - 48px)); margin-inline: auto; }
+.as-heading-band { border-bottom: 1px solid var(--border-subtle); background: color-mix(in srgb, var(--bg-elevated) 78%, var(--bg-base)); }
+.as-heading-band > .as-shell { padding-block: 17px 18px; }
+.as-breadcrumb { display: flex; min-height: 19px; align-items: center; gap: 9px; color: var(--text-muted); font-size: 12px; }
+.as-breadcrumb a { color: var(--text-secondary); transition: color 140ms ease; }
+.as-breadcrumb a:hover { color: var(--color-accent); }
+.as-breadcrumb svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+[dir="rtl"] .as-breadcrumb svg { transform: scaleX(-1); }
+.as-breadcrumb [aria-current="page"] { color: var(--text-primary); text-decoration: underline; text-underline-offset: 3px; }
+.as-heading-band h1 { margin-top: 13px; font-size: clamp(27px, 3vw, 36px); font-weight: 820; line-height: 1.12; letter-spacing: -.035em; }
+.as-heading-band p { margin-top: 4px; color: var(--text-secondary); font-size: 15px; }
+.as-content { max-width: 1136px; padding-block: 20px 26px; }
+.as-tabs { display: flex; min-height: 58px; align-items: stretch; gap: 4px; border-bottom: 1px solid var(--border-subtle); }
+.as-tab { position: relative; display: inline-flex; min-width: 190px; align-items: center; justify-content: center; gap: 12px; border: 0; border-radius: 10px 10px 0 0; padding: 0 22px; background: transparent; color: var(--text-secondary); font-size: 14px; font-weight: 700; cursor: pointer; transition: color 150ms ease, background 150ms ease; }
+.as-tab:hover { background: color-mix(in srgb, var(--surface-1) 60%, transparent); color: var(--text-primary); }
+.as-tab::after { position: absolute; inset-inline: 0; bottom: -1px; height: 2px; background: transparent; content: ''; }
+.as-tab.is-active { color: var(--color-accent); }
+.as-tab.is-active::after { background: var(--color-accent); }
+.as-tab svg { width: 21px; height: 21px; flex: 0 0 21px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.as-tab:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: -3px; }
+.as-card { margin-top: 24px; border: 1px solid var(--border-subtle); border-radius: 11px; padding: 26px 30px 16px; background: var(--surface-1); box-shadow: var(--shadow-sm); }
+.as-card-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; border-bottom: 1px solid color-mix(in srgb, var(--border-subtle) 78%, transparent); padding-bottom: 17px; }
+.as-card-heading h2 { font-size: 22px; font-weight: 800; line-height: 1.25; letter-spacing: -.025em; }
+.as-card-heading p { margin-top: 3px; color: var(--text-secondary); font-size: 14px; line-height: 1.45; }
+.as-form-fields { display: grid; gap: 24px; padding-block: 20px 26px; }
+.as-email-fields { gap: 17px; }
+.as-current-email { display: grid; gap: 4px; border: 1px solid var(--border-subtle); border-radius: 8px; padding: 13px 15px; background: var(--surface-2); }
+.as-current-email > span { color: var(--text-muted); font-size: 11px; font-weight: 700; letter-spacing: .045em; text-transform: uppercase; }
+.as-current-email strong { color: var(--text-primary); font-size: 14px; font-weight: 650; }
+.as-email-verify-heading { align-items: center; }
+.as-email-verify-card { position: relative; overflow: hidden; border-color: color-mix(in srgb, var(--color-accent) 23%, var(--border-subtle)); box-shadow: var(--shadow-md, var(--shadow-sm)); }
+.as-email-verify-card::before { position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, var(--color-accent), color-mix(in srgb, var(--color-accent) 16%, transparent)); content: ''; }
+.as-email-step { flex: 0 0 auto; border: 1px solid color-mix(in srgb, var(--color-accent) 25%, var(--border-subtle)); border-radius: 999px; padding: 6px 11px; background: color-mix(in srgb, var(--color-accent) 7%, var(--surface-1)); color: var(--color-accent); font-size: 11px; font-weight: 750; }
+.as-email-destination { display: flex; align-items: center; gap: 13px; margin-top: 18px; border: 1px solid var(--border-subtle); border-radius: 10px; padding: 13px 15px; background: var(--surface-2); }
+.as-email-destination__icon { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; border-radius: 50%; background: color-mix(in srgb, var(--color-accent) 11%, var(--surface-1)); color: var(--color-accent); }
+.as-email-destination__icon svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.as-email-destination > span:last-child { display: grid; min-width: 0; gap: 3px; }
+.as-email-destination small { color: var(--text-secondary); font-size: 11px; }
+.as-email-destination strong { overflow-wrap: anywhere; color: var(--text-primary); font-size: 14px; font-weight: 700; }
+.as-dev-code-note { display: flex; width: fit-content; align-items: center; gap: 10px; margin-top: 10px; border: 1px solid var(--border-subtle); border-radius: 7px; padding: 6px 9px; background: var(--surface-1); color: var(--text-muted); font-size: 10px; }
+.as-dev-code-note code { border-radius: 5px; padding: 4px 8px; background: color-mix(in srgb, var(--color-accent) 8%, var(--surface-1)); color: var(--color-accent); font-size: 13px; font-weight: 800; letter-spacing: .16em; }
+.as-email-code-fields { grid-template-columns: minmax(0, 1fr) minmax(240px, .85fr); align-items: center; }
+.as-email-code-fields .as-field { max-width: 440px; }
+.as-code-input-wrap { max-width: 360px; border-radius: 9px; background: var(--surface-2); }
+.as-input-wrap input.as-code-input { height: 58px; padding-inline: 20px; text-align: center; font-size: 21px; font-weight: 750; font-variant-numeric: tabular-nums; letter-spacing: .24em; }
+.as-email-security-note { display: flex; min-height: 58px; align-items: center; gap: 11px; border: 1px solid var(--border-subtle); border-radius: 9px; padding: 12px 14px; background: var(--surface-2); color: var(--text-secondary); font-size: 12px; line-height: 1.55; }
+.as-email-security-note svg { width: 23px; height: 23px; flex: 0 0 23px; fill: none; stroke: var(--color-accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.as-field { display: grid; min-width: 0; align-content: start; gap: 7px; color: var(--text-primary); font-size: 13px; font-weight: 700; }
+.as-field > span:first-child { line-height: 1.3; }
+.as-field em { color: var(--color-live); font-style: normal; }
+.as-input-wrap { position: relative; display: flex; min-width: 0; align-items: center; border: 1px solid var(--border-strong); border-radius: 7px; background: var(--surface-input, var(--bg-elevated)); transition: border-color 150ms ease, box-shadow 150ms ease; }
+.as-input-wrap--readonly { background: color-mix(in srgb, var(--surface-2) 64%, var(--surface-input, var(--bg-elevated))); }
+.as-input-wrap--readonly input { cursor: default; }
+.as-input-wrap:focus-within { border-color: var(--color-accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent) 15%, transparent); }
+.as-input-wrap.has-error { border-color: var(--color-live); }
+.as-input-wrap > svg { width: 19px; height: 19px; flex: 0 0 19px; margin-inline-start: 16px; fill: none; stroke: var(--text-secondary); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.as-input-wrap input { width: 100%; min-width: 0; height: 46px; border: 0; outline: 0; padding: 0 15px; background: transparent; color: var(--text-primary); font-size: 14px; font-weight: 500; }
+.as-input-wrap input:focus-visible { outline: 0; }
+.as-input-wrap input::placeholder { color: var(--text-muted); font-weight: 400; }
+.as-input-wrap input[aria-invalid="true"] { color: var(--text-primary); }
+.as-error { color: var(--color-live); font-size: 12px; font-weight: 600; line-height: 1.4; }
+.as-guidance { color: var(--text-secondary); font-size: 12px; font-weight: 400; line-height: 1.5; }
+.as-card-actions { display: flex; min-height: 60px; align-items: center; justify-content: flex-end; gap: 18px; border-top: 1px solid color-mix(in srgb, var(--border-subtle) 78%, transparent); padding-top: 14px; }
+.as-action-buttons { display: flex; flex: 0 0 auto; align-items: center; gap: 12px; }
+.as-button { display: inline-flex; min-width: 144px; min-height: 44px; align-items: center; justify-content: center; border: 1px solid transparent; border-radius: 7px; padding: 0 20px; font-size: 13px; font-weight: 750; transition: background 140ms ease, border-color 140ms ease, color 140ms ease, transform 140ms ease, box-shadow 140ms ease; }
+.as-button--secondary { border-color: var(--border-strong); background: transparent; color: var(--text-primary); }
+.as-button--secondary:hover { border-color: var(--color-accent); background: color-mix(in srgb, var(--color-accent) 6%, var(--surface-1)); }
+.as-button--primary { background: var(--color-accent); box-shadow: 0 3px 9px color-mix(in srgb, var(--color-accent) 18%, transparent); color: var(--bg-base); }
+[data-theme="light"] .as-button--primary { color: #fff; }
+.as-button--primary:hover { background: var(--color-accent-hover); transform: translateY(-1px); }
+.as-button:disabled { cursor: wait; opacity: .7; transform: none; }
+.as-button:focus-visible, .as-forgot-link:focus-visible, .as-visibility-toggle:focus-visible { outline: 3px solid color-mix(in srgb, var(--color-accent) 48%, transparent); outline-offset: 2px; }
+.as-feedback { flex: 1 1 auto; color: var(--text-secondary); font-size: 12px; line-height: 1.45; }
+.as-feedback.is-error { color: var(--color-live); }
+.as-feedback.is-success { color: var(--color-success, #32805b); }
+.as-card-heading--password { align-items: center; border-bottom: 0; padding-bottom: 6px; }
+.as-forgot-link { flex: 0 0 auto; color: var(--color-accent); font-size: 13px; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
+.as-forgot-link:hover { color: var(--color-accent-hover); }
+.as-password-fields { gap: 16px; padding-block: 10px 18px; }
+.as-input-wrap--password input { padding-inline-end: 8px; }
+.as-input-wrap--password .as-lock-icon { color: var(--text-secondary); }
+.as-visibility-toggle { display: grid; width: 44px; height: 44px; flex: 0 0 44px; place-items: center; border: 0; border-radius: 6px; background: transparent; color: var(--text-primary); }
+.as-visibility-toggle:hover { color: var(--color-accent); }
+.as-visibility-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.as-password-bottom { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 22px; border-top: 1px solid color-mix(in srgb, var(--border-subtle) 78%, transparent); padding-top: 16px; }
+.as-security-note { display: flex; min-height: 64px; align-items: center; gap: 13px; border: 1px solid color-mix(in srgb, var(--color-accent) 18%, var(--border-subtle)); border-radius: 8px; padding: 11px 14px; background: color-mix(in srgb, var(--color-accent) 6%, var(--surface-1)); }
+.as-security-icon { display: grid; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; border-radius: 50%; background: color-mix(in srgb, var(--color-accent) 12%, var(--surface-1)); color: var(--color-accent); }
+.as-security-icon svg { width: 23px; height: 23px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.as-security-note > span:last-child { display: grid; gap: 2px; }
+.as-security-note strong { color: var(--text-primary); font-size: 13px; font-weight: 750; }
+.as-security-note > span:last-child > span { color: var(--text-secondary); font-size: 12px; line-height: 1.45; }
+.as-card-actions--password { min-height: auto; border-top: 0; padding: 0; }
+.as-state { display: flex; min-height: 130px; align-items: center; justify-content: center; gap: 12px; color: var(--text-secondary); }
+.as-spinner { width: 18px; height: 18px; border: 2px solid currentColor; border-inline-end-color: transparent; border-radius: 50%; animation: as-spin .7s linear infinite; }
+@keyframes as-spin { to { transform: rotate(360deg); } }
+[dir="rtl"] .as-tab, [dir="rtl"] .as-card, [dir="rtl"] .as-breadcrumb, [dir="rtl"] .as-security-note { text-align: start; }
+[dir="rtl"] .as-input-wrap input { direction: rtl; text-align: right; }
+[dir="rtl"] #as-email-verification-code { direction: ltr; text-align: center; }
+
+@media (max-width: 760px) {
+  .as-shell { width: calc(100% - 32px); }
+  .as-heading-band > .as-shell { padding-block: 14px 16px; }
+  .as-heading-band h1 { margin-top: 10px; font-size: 28px; }
+  .as-heading-band p { font-size: 13px; }
+  .as-content { padding-block: 14px 24px; }
+  .as-tabs { min-height: 54px; }
+  .as-tab { min-width: 0; min-height: 62px; flex: 1 1 0; flex-direction: column; gap: 5px; padding-inline: 4px; font-size: 11px; line-height: 1.2; text-align: center; }
+  .as-tab svg { width: 19px; height: 19px; flex-basis: 19px; }
+  .as-card { margin-top: 17px; border-radius: 10px; padding: 20px 18px 14px; }
+  .as-card-heading h2 { font-size: 19px; }
+  .as-card-heading p { font-size: 13px; }
+  .as-form-fields { gap: 18px; padding-block: 17px 21px; }
+  .as-password-fields { gap: 15px; padding-block: 12px 17px; }
+  .as-input-wrap input { height: 46px; }
+  .as-card-actions { align-items: stretch; flex-direction: column-reverse; gap: 10px; }
+  .as-action-buttons { width: 100%; }
+  .as-button { min-width: 0; flex: 1; }
+  .as-feedback { flex-basis: auto; }
+  .as-password-bottom { grid-template-columns: 1fr; gap: 15px; }
+  .as-email-code-fields { grid-template-columns: 1fr; gap: 13px; }
+  .as-email-code-fields .as-field { max-width: none; }
+  .as-security-note { align-items: flex-start; }
+  .as-card-actions--password { align-items: stretch; flex-direction: column-reverse; }
+  .as-page > main { padding-bottom: 68px; }
+}
+
+@media (max-width: 420px) {
+  .as-shell { width: calc(100% - 24px); }
+  .as-card { padding-inline: 14px; }
+  .as-card-heading--password { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .as-tab { gap: 5px; font-size: 10px; }
+  .as-tab svg { width: 17px; height: 17px; flex-basis: 17px; }
+  .as-email-step { padding-inline: 8px; }
+  .as-action-buttons { gap: 8px; }
+  .as-button { padding-inline: 12px; font-size: 12px; }
+  .as-security-note { gap: 10px; padding-inline: 11px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .as-spinner { animation-duration: 1.4s; }
+  .as-tab, .as-button, .as-input-wrap, .as-forgot-link { transition-duration: 0.01ms; }
+}

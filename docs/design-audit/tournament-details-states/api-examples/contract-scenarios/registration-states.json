@@ -1,0 +1,159 @@
+{
+  "evidence": "CONTRACT EXAMPLE — Postman documented authenticated Player registration response; not used by public Tournament Details.",
+  "request": {
+    "method": "POST",
+    "url": "/api/competitions/{competitionId}/registrations",
+    "auth": "Sanctum Bearer token for active Player"
+  },
+  "paidPending": {
+    "code": 201,
+    "success": 1,
+    "status": 1,
+    "errors": null,
+    "message": "Competition registration created successfully",
+    "data": {
+      "id": 123,
+      "competition_id": 10,
+      "competition": {
+        "id": 10,
+        "type": "tournament",
+        "name": "CueArena Open",
+        "cover": null,
+        "start_date": "2026-11-10",
+        "end_date": "2026-11-12",
+        "registration_deadline": "2026-11-01"
+      },
+      "player": {
+        "id": 77,
+        "name": "Alex Morgan",
+        "image": null
+      },
+      "status": "pending",
+      "notes": "I prefer evening matches.",
+      "entry_fee_amount": "25.00",
+      "currency": "GBP",
+      "created_at": "2026-10-14T11:00:00.000000Z",
+      "approved_at": null,
+      "rejected_at": null,
+      "reviewed_at": null,
+      "rejection_reason": null,
+      "payment_link": null,
+      "payment_link_issued_at": null,
+      "payment_link_email_delivered_at": null,
+      "payment_link_prepared_at": null,
+      "payment_link_sent_at": null,
+      "payment_proof": null,
+      "status_history": [
+        {
+          "from_status": null,
+          "to_status": "pending",
+          "actor": "Alex Morgan",
+          "reason": null,
+          "created_at": "2026-10-14T11:00:00.000000Z"
+        }
+      ]
+    }
+  },
+  "documentedRegistrationStatuses": [
+    "pending",
+    "payment_link_sent",
+    "payment_under_review",
+    "approved",
+    "rejected",
+    "payment_rejected"
+  ],
+  "contractNotes": [
+    "Public approved-player roster exposes only approved participants, not these registration/payment states.",
+    "Free registration is immediately approved when approval_required=false and pending when approval_required=true.",
+    "Paid join response starts pending and snapshots entry fee/currency.",
+    "Postman free-registration example shows entry_fee_amount 25.00 despite describing a free competition; preserve this contract inconsistency rather than using it as a free-price example.",
+    "GET /api/me/competition-registrations is authenticated and returns the current Player's paginated registration history; GET /api/registrations/{id} is viewer-specific. Neither is called by this public details page.",
+    "The Postman example called free auto-approved contains entry_fee_amount=25.00 GBP; this conflicts with the scenario label and is preserved as a contract-fixture inconsistency. Do not use it as evidence that a free registration is charged 25 GBP."
+  ],
+  "freeAutoApprovedPostmanExample": {
+    "code": 201,
+    "success": 1,
+    "status": 1,
+    "errors": null,
+    "message": "Competition registration created successfully",
+    "data": {
+      "id": 124,
+      "competition_id": 10,
+      "competition": {
+        "id": 10,
+        "type": "tournament",
+        "name": "CueArena Open",
+        "cover": null,
+        "start_date": "2026-11-10",
+        "end_date": "2026-11-12",
+        "registration_deadline": "2026-11-01"
+      },
+      "player": {
+        "id": 78,
+        "name": "Jamie Patel",
+        "image": null
+      },
+      "status": "approved",
+      "notes": null,
+      "entry_fee_amount": "25.00",
+      "currency": "GBP",
+      "created_at": "2026-10-14T11:00:00.000000Z",
+      "approved_at": "2026-10-14T12:10:00.000000Z",
+      "rejected_at": null,
+      "reviewed_at": "2026-10-14T12:10:00.000000Z",
+      "rejection_reason": null,
+      "payment_link": null,
+      "payment_link_issued_at": null,
+      "payment_link_email_delivered_at": null,
+      "payment_link_prepared_at": null,
+      "payment_link_sent_at": null,
+      "payment_proof": null,
+      "status_history": [
+        {
+          "from_status": null,
+          "to_status": "pending",
+          "actor": "Jamie Patel",
+          "reason": null,
+          "created_at": "2026-10-14T11:00:00.000000Z"
+        },
+        {
+          "from_status": "pending",
+          "to_status": "approved",
+          "actor": "CueArena Club",
+          "reason": null,
+          "created_at": "2026-10-14T12:00:00.000000Z"
+        }
+      ]
+    }
+  },
+  "duplicateActiveRegistration": {
+    "code": 409,
+    "status": 0,
+    "errors": null,
+    "message": "You already have an active registration for this competition.",
+    "data": null
+  },
+  "unauthenticatedRegistrationRequest": {
+    "code": 401,
+    "status": 0,
+    "errors": null,
+    "message": "Unauthenticated",
+    "data": null
+  },
+  "emptyViewerRegistrationHistory": {
+    "code": 200,
+    "success": 1,
+    "status": 1,
+    "errors": null,
+    "message": "Your competition registrations retrieved successfully",
+    "data": {
+      "total": 0,
+      "count": 0,
+      "per_page": 12,
+      "current_page": 1,
+      "total_pages": 1,
+      "last_page": 1,
+      "data": []
+    }
+  }
+}

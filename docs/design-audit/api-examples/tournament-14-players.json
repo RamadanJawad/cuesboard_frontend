@@ -1,0 +1,45 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "Competition approved Players retrieved successfully",
+  "data": {
+    "total": 8,
+    "count": 8,
+    "per_page": 50,
+    "current_page": 1,
+    "total_pages": 1,
+    "last_page": 1,
+    "data": [
+      {
+        "id": 3,
+        "name": "Demo Player 01",
+        "image": null,
+        "city": "Cairo",
+        "country": {
+          "id": 68,
+          "name": "Egypt",
+          "iso2": "EG",
+          "flag_emoji": "🇪🇬"
+        },
+        "international_rank": 1,
+        "cue_rank": 1
+      },
+      {
+        "id": 4,
+        "name": "Demo Player 02",
+        "image": null,
+        "city": "Alexandria",
+        "country": {
+          "id": 68,
+          "name": "Egypt",
+          "iso2": "EG",
+          "flag_emoji": "🇪🇬"
+        },
+        "international_rank": 2,
+        "cue_rank": 2
+      }
+    ]
+  }
+}

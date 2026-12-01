@@ -1,0 +1,257 @@
+{
+  "evidence": "SYNTHETIC DERIVED SHAPE — frontend normalization applied to the verified Competition 14 capture; only representative nested rows shown.",
+  "tournament": {
+    "id": 14,
+    "title": "CueArena Double Elimination Recheck 10-Ball",
+    "description": "Development tournament for verifying the updated Double Elimination loser advancement behavior.",
+    "cover": "http://localhost:7000/uploads/competitions/covers/p7C1vjjJ26bIXGXDMUtQBdTzGq0yPF81bzuFBVMN.png",
+    "isFeatured": false,
+    "organizer": {
+      "name": "CueArena Club",
+      "logo": "",
+      "countryCode": "EG",
+      "countryName": "Egypt"
+    },
+    "countryCode": "",
+    "playedInCountry": "Egypt",
+    "location": "Cairo, Egypt",
+    "startAt": "2026-11-15",
+    "endAt": "2026-11-22",
+    "registrationDeadline": "2026-11-14",
+    "gameType": "Pool",
+    "discipline": "10-Ball",
+    "format": "Double Elimination",
+    "raceTo": 2,
+    "rounds": null,
+    "joinedPlayers": null,
+    "maxPlayers": 8,
+    "entryFee": "0.00 EGP",
+    "prizePool": "0.00 EGP",
+    "currency": "EGP",
+    "tags": [],
+    "processStatus": "completed",
+    "status": "upcoming",
+    "detail": {
+      "description": "Development tournament for verifying the updated Double Elimination loser advancement behavior.",
+      "endAt": "2026-11-22",
+      "playerCount": 8,
+      "maxPlayers": 8,
+      "entryFee": "0.00 EGP",
+      "entryFeeAmount": 0,
+      "prizePool": "0.00 EGP",
+      "prizeLabel": "Total Prize Pool",
+      "winConditionType": "race_to",
+      "bestOf": null,
+      "ruleset": "World Pool Rules",
+      "division": "All Levels",
+      "breakFormat": "winner_break",
+      "handicap": false,
+      "visibility": "public",
+      "approvalRequired": true,
+      "registrationType": "open",
+      "registrationStartDate": "2026-10-17",
+      "registrationDeadline": "2026-11-14",
+      "timezone": "UTC",
+      "checkInTime": "09:00:00",
+      "firstMatchTime": "10:00:00",
+      "lastMatchTime": "18:00:00",
+      "checkoutTime": "19:00:00",
+      "playerRequirements": "",
+      "prizeNotes": "notes",
+      "refundPolicy": "No entry fee is charged for this development event.",
+      "dressType": "Smart casual",
+      "welcomeMessage": "Welcome to this CueArena development event.",
+      "contactEmail": "",
+      "supportContact": "CueArena Club Support",
+      "streamUrl": "",
+      "socialLinks": [],
+      "tags": [],
+      "documents": [],
+      "registration": {
+        "label": "Open Registration"
+      },
+      "format": {
+        "title": "Double Elimination",
+        "lines": [
+          "Pool",
+          "Race to 2",
+          "World Pool Rules"
+        ]
+      },
+      "venue": {
+        "name": "Corner Pocket Sports Club",
+        "address": [
+          "1 Example Street",
+          "London",
+          "Egypt"
+        ],
+        "image": "",
+        "tables": 12
+      },
+      "venues": [
+        {
+          "id": 2,
+          "name": "Corner Pocket Sports Club",
+          "address": "1 Example Street",
+          "city": "London",
+          "countryName": "Egypt",
+          "tables": 12,
+          "image": "",
+          "description": "",
+          "lat": null,
+          "lng": null,
+          "isPrimary": true
+        }
+      ],
+      "rules": [
+        "Pool 10-Ball, World Pool Rules, Race To 2, Winner Break. Double Elimination has separate Winners and Losers Brackets. No Grand Final, Grand Final Reset, or match between the two bracket winners."
+      ],
+      "matches": [
+        {
+          "id": 42,
+          "competition_id": 14,
+          "match_number": 1,
+          "round_number": 1,
+          "round_type": "quarter_final",
+          "bracket_side": "winners",
+          "status": "completed",
+          "player_1_score": 2,
+          "player_2_score": 0,
+          "winner_id": 10,
+          "loser_id": 9,
+          "result_type": "recorded_units",
+          "has_recorded_score": true,
+          "player1": {
+            "id": 10,
+            "name": "Demo Player 08",
+            "image": "",
+            "country": "eg",
+            "flag": "🇪🇬"
+          },
+          "player2": {
+            "id": 9,
+            "name": "Demo Player 07",
+            "image": "",
+            "country": "eg",
+            "flag": "🇪🇬"
+          },
+          "players": [
+            {
+              "id": 10,
+              "name": "Demo Player 08",
+              "image": "",
+              "country": "eg",
+              "flag": "🇪🇬",
+              "winner": true,
+              "score": "2"
+            },
+            {
+              "id": 9,
+              "name": "Demo Player 07",
+              "image": "",
+              "country": "eg",
+              "flag": "🇪🇬",
+              "winner": false,
+              "score": "0"
+            }
+          ],
+          "score1": 2,
+          "score2": 0,
+          "winnerId": 10,
+          "resultType": "recorded_units",
+          "bracketSide": "winners",
+          "round": "quarter_final"
+        },
+        {
+          "id": 43,
+          "competition_id": 14,
+          "match_number": 2,
+          "round_number": 1,
+          "round_type": "quarter_final",
+          "bracket_side": "winners",
+          "status": "completed",
+          "player_1_score": 0,
+          "player_2_score": 0,
+          "winner_id": 8,
+          "loser_id": 7,
+          "result_type": "winner_only",
+          "has_recorded_score": false,
+          "player1": {
+            "id": 8,
+            "name": "Demo Player 06",
+            "image": "",
+            "country": "eg",
+            "flag": "🇪🇬"
+          },
+          "player2": {
+            "id": 7,
+            "name": "Demo Player 05",
+            "image": "",
+            "country": "eg",
+            "flag": "🇪🇬"
+          },
+          "players": [
+            {
+              "id": 8,
+              "name": "Demo Player 06",
+              "image": "",
+              "country": "eg",
+              "flag": "🇪🇬",
+              "winner": true,
+              "score": null
+            },
+            {
+              "id": 7,
+              "name": "Demo Player 05",
+              "image": "",
+              "country": "eg",
+              "flag": "🇪🇬",
+              "winner": false,
+              "score": null
+            }
+          ],
+          "score1": 0,
+          "score2": 0,
+          "winnerId": 8,
+          "resultType": "winner_only",
+          "bracketSide": "winners",
+          "round": "quarter_final"
+        }
+      ],
+      "participants": [
+        {
+          "id": 3,
+          "name": "Demo Player 01",
+          "image": "",
+          "country": "Egypt",
+          "flag": "🇪🇬",
+          "city": "Cairo",
+          "internationalRank": 1,
+          "cueRank": 1
+        },
+        {
+          "id": 4,
+          "name": "Demo Player 02",
+          "image": "",
+          "country": "Egypt",
+          "flag": "🇪🇬",
+          "city": "Alexandria",
+          "internationalRank": 2,
+          "cueRank": 2
+        }
+      ],
+      "bracket": null,
+      "seedPlayers": [],
+      "pointsSystem": null
+    },
+    "action": "Join Tournament"
+  },
+  "normalizationNotes": [
+    "status is date-derived by mapPublicTournament and can conflict with processStatus; detail UI renders processStatus.",
+    "The raw detail capture has no joined_players/players_count, so top-level joinedPlayers is null; detail.playerCount is replaced by the actual roster length (8).",
+    "Match and participant arrays above intentionally show representative rows only; live service fetches all pages before normalization.",
+    "winner_only preserves raw score1/score2 0 but normalized players[].score is null and the score component hides the numbers.",
+    "The public live capture was sanitized, so contactEmail is empty in this derivative.",
+    "Competition 14 primary_venue has latitude/longitude, but its venues[] relation lacks them; mapper does not merge coordinates, so the normalized venues row has null lat/lng and the current Overview map action is hidden."
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "Competition matches retrieved successfully",
+  "data": {
+    "total": 8,
+    "count": 8,
+    "per_page": 50,
+    "current_page": 1,
+    "total_pages": 1,
+    "last_page": 1,
+    "data": [
+      {
+        "id": 34,
+        "competition_id": 13,
+        "match_number": 1,
+        "round_number": 1,
+        "round_type": "quarter_final",
+        "bracket_side": "winners",
+        "status": "completed",
+        "player_1": {
+          "id": 10,
+          "name": "Demo Player 08",
+          "image": null,
+          "city": "Giza",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 8,
+          "cue_rank": 8
+        },
+        "player_2": {
+          "id": 9,
+          "name": "Demo Player 07",
+          "image": null,
+          "city": "Alexandria",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 7,
+          "cue_rank": 7
+        },
+        "player_1_score": 2,
+        "player_2_score": 0,
+        "winner_id": 10,
+        "loser_id": 9,
+        "result_type": "recorded_units",
+        "has_recorded_score": true,
+        "scheduled_at": "2026-11-01T10:00:00.000000Z",
+        "timezone": "UTC",
+        "venue": {
+          "id": 2,
+          "name": "Corner Pocket Sports Club",
+          "city": "London"
+        },
+        "table_number": "1",
+        "winner_next_match_number": 5,
+        "loser_next_match_number": 8,
+        "player_1_source_match_id": null,
+        "player_1_source_result": null,
+        "player_2_source_match_id": null,
+        "player_2_source_result": null
+      },
+      {
+        "id": 40,
+        "competition_id": 13,
+        "match_number": 7,
+        "round_number": 3,
+        "round_type": "final",
+        "bracket_side": "winners",
+        "status": "waiting_for_players",
+        "player_1": {
+          "id": 10,
+          "name": "Demo Player 08",
+          "image": null,
+          "city": "Giza",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 8,
+          "cue_rank": 8
+        },
+        "player_2": null,
+        "player_1_score": 0,
+        "player_2_score": 0,
+        "winner_id": null,
+        "loser_id": null,
+        "result_type": "none",
+        "has_recorded_score": false,
+        "scheduled_at": null,
+        "timezone": "UTC",
+        "venue": null,
+        "table_number": null,
+        "winner_next_match_number": null,
+        "loser_next_match_number": null,
+        "player_1_source_match_id": 38,
+        "player_1_source_result": "winner",
+        "player_2_source_match_id": null,
+        "player_2_source_result": null
+      },
+      {
+        "id": 41,
+        "competition_id": 13,
+        "match_number": 8,
+        "round_number": 3,
+        "round_type": "final",
+        "bracket_side": "winners",
+        "status": "waiting_for_players",
+        "player_1": {
+          "id": 5,
+          "name": "Demo Player 03",
+          "image": null,
+          "city": "Giza",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 3,
+          "cue_rank": 3
+        },
+        "player_2": null,
+        "player_1_score": 0,
+        "player_2_score": 0,
+        "winner_id": null,
+        "loser_id": null,
+        "result_type": "none",
+        "has_recorded_score": false,
+        "scheduled_at": null,
+        "timezone": "UTC",
+        "venue": null,
+        "table_number": null,
+        "winner_next_match_number": null,
+        "loser_next_match_number": null,
+        "player_1_source_match_id": 39,
+        "player_1_source_result": "winner",
+        "player_2_source_match_id": null,
+        "player_2_source_result": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+.challenges-page {
+  min-height: 100vh;
+  color: var(--text-primary);
+  background: var(--bg-base);
+}
+
+.challenges-page :where(button, a, input, select, summary):focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.challenge-detail-skeleton,
+.challenge-detail-error {
+  display: grid;
+  min-height: 260px;
+  align-content: center;
+  justify-items: center;
+  gap: 12px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 14px;
+  padding: 24px;
+  color: var(--text-secondary);
+  background: var(--surface-1);
+  text-align: center;
+}
+
+.challenge-detail-error h1,
+.challenge-detail-error p {
+  margin: 0;
+}
+
+.challenge-detail-error h1 {
+  color: var(--text-primary);
+  font-size: 22px;
+}

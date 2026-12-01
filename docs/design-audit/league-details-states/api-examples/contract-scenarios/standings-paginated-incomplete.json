@@ -1,0 +1,87 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "League standings retrieved successfully",
+  "data": {
+    "competition": {
+      "id": 9001,
+      "type": "league",
+      "name": "Synthetic Round Robin League",
+      "process_status": "in_progress",
+      "rounds": 3,
+      "points_system": {
+        "win": 3,
+        "draw": 1,
+        "loss": 0
+      }
+    },
+    "standings": {
+      "total": 5,
+      "count": 2,
+      "per_page": 2,
+      "current_page": 1,
+      "total_pages": 3,
+      "last_page": 3,
+      "data": [
+        {
+          "position": 1,
+          "player_id": 21,
+          "played": 3,
+          "won": 2,
+          "lost": 1,
+          "points": 6,
+          "units_won": 4,
+          "units_lost": 2,
+          "unit_difference": 2,
+          "scored_matches": 2,
+          "unscored_completed_matches": 1,
+          "unit_statistics_complete": false,
+          "player": {
+            "id": 21,
+            "name": "Morgan Chen",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 1,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 0,
+            "cue_rank": 0
+          }
+        },
+        {
+          "position": 2,
+          "player_id": 25,
+          "played": 3,
+          "won": 2,
+          "lost": 1,
+          "points": 6,
+          "units_won": 3,
+          "units_lost": 2,
+          "unit_difference": 1,
+          "scored_matches": 2,
+          "unscored_completed_matches": 1,
+          "unit_statistics_complete": false,
+          "player": {
+            "id": 25,
+            "name": "Sam Lee",
+            "image": "https://example.invalid/players/25.png",
+            "city": "Giza",
+            "country": {
+              "id": 1,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 0,
+            "cue_rank": 0
+          }
+        }
+      ]
+    }
+  }
+}

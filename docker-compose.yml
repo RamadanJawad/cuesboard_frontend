@@ -1,0 +1,22 @@
+services:
+  # ── Development ────────────────────────────────────────────────────────────
+  # Hot-reload dev server. Source is mounted so file changes are reflected
+  # instantly without rebuilding the image.
+  # Usage: docker compose up dev
+  dev:
+    image: node:22-alpine
+    working_dir: /app
+    volumes:
+      - .:/app
+      - /app/node_modules   # keep container node_modules isolated
+    ports:
+      - "5173:5173"
+    command: sh -c "npm install && npm run dev"
+
+  # ── Production ─────────────────────────────────────────────────────────────
+  # Builds the app and serves it with nginx.
+  # Usage: docker compose up --build vue
+  vue:
+    build: .
+    ports:
+      - "80:80"

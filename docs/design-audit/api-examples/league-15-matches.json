@@ -1,0 +1,176 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "Competition matches retrieved successfully",
+  "data": {
+    "total": 6,
+    "count": 6,
+    "per_page": 50,
+    "current_page": 1,
+    "total_pages": 1,
+    "last_page": 1,
+    "data": [
+      {
+        "id": 840,
+        "competition_id": 15,
+        "match_number": 1,
+        "round_number": 1,
+        "round_type": "regular_round",
+        "bracket_side": null,
+        "status": "completed",
+        "player_1": {
+          "id": 3,
+          "name": "Demo Player 01",
+          "image": null,
+          "city": "Cairo",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 1,
+          "cue_rank": 1
+        },
+        "player_2": {
+          "id": 6,
+          "name": "Demo Player 04",
+          "image": null,
+          "city": "Mansoura",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 4,
+          "cue_rank": 4
+        },
+        "player_1_score": 2,
+        "player_2_score": 0,
+        "winner_id": 3,
+        "loser_id": 6,
+        "result_type": "recorded_units",
+        "has_recorded_score": true,
+        "scheduled_at": null,
+        "timezone": "UTC",
+        "venue": null,
+        "table_number": null,
+        "winner_next_match_number": null,
+        "loser_next_match_number": null,
+        "player_1_source_match_id": null,
+        "player_1_source_result": null,
+        "player_2_source_match_id": null,
+        "player_2_source_result": null
+      },
+      {
+        "id": 841,
+        "competition_id": 15,
+        "match_number": 2,
+        "round_number": 1,
+        "round_type": "regular_round",
+        "bracket_side": null,
+        "status": "completed",
+        "player_1": {
+          "id": 4,
+          "name": "Demo Player 02",
+          "image": null,
+          "city": "Alexandria",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 2,
+          "cue_rank": 2
+        },
+        "player_2": {
+          "id": 5,
+          "name": "Demo Player 03",
+          "image": null,
+          "city": "Giza",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 3,
+          "cue_rank": 3
+        },
+        "player_1_score": 1,
+        "player_2_score": 2,
+        "winner_id": 5,
+        "loser_id": 4,
+        "result_type": "recorded_units",
+        "has_recorded_score": true,
+        "scheduled_at": null,
+        "timezone": "UTC",
+        "venue": null,
+        "table_number": null,
+        "winner_next_match_number": null,
+        "loser_next_match_number": null,
+        "player_1_source_match_id": null,
+        "player_1_source_result": null,
+        "player_2_source_match_id": null,
+        "player_2_source_result": null
+      },
+      {
+        "id": 842,
+        "competition_id": 15,
+        "match_number": 3,
+        "round_number": 2,
+        "round_type": "regular_round",
+        "bracket_side": null,
+        "status": "completed",
+        "player_1": {
+          "id": 5,
+          "name": "Demo Player 03",
+          "image": null,
+          "city": "Giza",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 3,
+          "cue_rank": 3
+        },
+        "player_2": {
+          "id": 3,
+          "name": "Demo Player 01",
+          "image": null,
+          "city": "Cairo",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 1,
+          "cue_rank": 1
+        },
+        "player_1_score": 0,
+        "player_2_score": 0,
+        "winner_id": 5,
+        "loser_id": 3,
+        "result_type": "winner_only",
+        "has_recorded_score": false,
+        "scheduled_at": null,
+        "timezone": "UTC",
+        "venue": null,
+        "table_number": null,
+        "winner_next_match_number": null,
+        "loser_next_match_number": null,
+        "player_1_source_match_id": null,
+        "player_1_source_result": null,
+        "player_2_source_match_id": null,
+        "player_2_source_result": null
+      }
+    ]
+  }
+}

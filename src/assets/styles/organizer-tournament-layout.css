@@ -1,0 +1,143 @@
+/* Pair primary information with its supporting panel, then keep each stack aligned. */
+@media (min-width: 901px) {
+  .org-tour-overview-grid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    align-items: start;
+    gap: 14px;
+  }
+
+  .org-tour-overview-grid > .org-tour-overview-column {
+    grid-column: span 6;
+    min-width: 0;
+    display: grid;
+    align-content: start;
+    gap: 14px;
+  }
+
+  .org-tour-overview-grid .org-tour-overview-column > .org-panel {
+    min-height: 0;
+  }
+
+  .org-tour-overview-grid > .org-tour-extra-details {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+
+  .org-tour-overview-grid .org-tour-extra-settings {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  }
+
+  .org-tour-overview-grid .org-registration-summary__body {
+    container-type: inline-size;
+  }
+}
+
+@media (min-width: 621px) and (max-width: 900px) {
+  .org-tour-overview-grid {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .org-tour-overview-grid > .org-tour-overview-column {
+    grid-column: 1 / -1;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+    gap: 14px;
+  }
+
+  .org-tour-overview-grid .org-tour-overview-column > .org-panel {
+    min-height: 0;
+  }
+}
+
+@media (min-width: 621px) and (max-width: 720px) {
+  .org-tour-overview-grid > .org-tour-overview-column {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (min-width: 701px) and (max-width: 1100px) {
+  .org-tour-detail-hero {
+    grid-template-columns: minmax(0, .34fr) minmax(0, .66fr);
+  }
+
+  .org-tour-meta-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .org-tour-overview-grid > .org-tour-overview-column {
+    display: contents;
+  }
+
+  .org-tour-overview-grid > .org-tour-overview-column--primary > .org-tour-about { order: 1; }
+  .org-tour-overview-grid > .org-tour-overview-column--summary > .org-registration-summary { order: 2; }
+  .org-tour-overview-grid > .org-tour-overview-column--primary > .org-tour-rules { order: 3; }
+  .org-tour-overview-grid > .org-tour-overview-column--summary > .org-tour-schedule { order: 4; }
+  .org-tour-overview-grid > .org-tour-extra-details { order: 5; }
+}
+
+@container (min-width: 621px) and (max-width: 820px) {
+  .org-tour-overview-grid .org-registration-summary__body > .org-registration-kpis {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Keep the key facts and registration pulse paired on tablet, without
+   squeezing two long-form panels into each half-width stack. */
+@media (min-width: 621px) and (max-width: 900px) {
+  .org-tour-overview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .org-tour-overview-grid > .org-tour-overview-column {
+    display: contents;
+  }
+
+  .org-tour-overview-grid > .org-tour-overview-column--primary > .org-tour-about {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .org-tour-overview-grid > .org-tour-overview-column--summary > .org-registration-summary {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .org-tour-overview-grid > .org-tour-overview-column--primary > .org-tour-rules {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .org-tour-overview-grid > .org-tour-overview-column--summary > .org-tour-schedule {
+    grid-column: 2;
+    grid-row: 2;
+  }
+
+  .org-tour-overview-grid > .org-tour-extra-details {
+    grid-column: 1 / -1;
+    grid-row: 3;
+  }
+}
+
+@media (min-width: 1200px) {
+  .org-tour-overview-grid .org-tour-extra-settings {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1199px) {
+  .org-tour-overview-grid .org-tour-extra-settings {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 621px) and (max-width: 900px) {
+  .org-tour-overview-grid .org-tour-extra-settings {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

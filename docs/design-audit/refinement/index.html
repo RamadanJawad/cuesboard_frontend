@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CueArena · Existing UI refinement review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f5;color:#202124;font:14px/1.5 system-ui,sans-serif}header{padding:16px 24px;background:white;border-bottom:1px solid #ddd}h1{font-size:20px;margin:0 0 4px}p{margin:0;color:#555}.controls{display:flex;flex-wrap:wrap;align-items:end;gap:12px;margin-top:14px}label{display:grid;gap:4px;font-size:12px}select,button,a.review-link{font:inherit;min-height:36px;border:1px solid #bbb;border-radius:6px;background:white;color:#202124;padding:6px 10px}button{cursor:pointer}button[aria-pressed=true]{background:#202124;color:white;border-color:#202124}a{color:#275b94}.review-link{display:inline-flex;align-items:center;text-decoration:none}.version{display:flex;gap:5px}#note{padding:8px 24px;font-size:12px;border-bottom:1px solid #ddd;background:#fafafa;min-height:35px}#stage{overflow:auto;padding:16px;min-height:calc(100vh - 200px)}.canvas{margin:auto;width:100%;height:calc(100vh - 245px);min-height:620px;position:relative;box-shadow:0 1px 8px #0002;background:white}iframe{width:100%;height:100%;border:0;display:block}iframe[hidden]{display:none}.help{max-width:1000px;margin:24px auto;padding:20px;background:white;border:1px solid #ddd}.help h2{font-size:16px;margin-top:0}.help p+p{margin-top:12px}@media(max-width:600px){header{padding:12px}#note{padding:8px 12px}.controls{gap:8px}select{max-width:90vw}#stage{padding:8px}}
+</style></head><body>
+<header><h1>CueArena · Same design, refined execution</h1><p>Read-only design review. Both versions render the existing Vue components with current development data. Only the proposed version loads local refinements.</p>
+<div class="controls">
+<label>Screen<select id="screen"></select></label>
+<label>Viewport<select id="width"><option value="fit">Fit window</option><option value="1280">Desktop · 1280px</option><option value="768">Tablet · 768px</option><option value="390">Mobile · 390px</option></select></label>
+<label>Theme<select id="theme"><option value="dark">Existing dark</option><option value="light">Existing warm light</option></select></label>
+<label>Language<select id="locale"><option value="en">English · LTR</option><option value="ar">العربية · RTL</option></select></label>
+<div class="version" aria-label="Comparison"><button id="before" aria-pressed="true">Before · current UI</button><button id="after" aria-pressed="false">After · proposed refinement</button></div>
+<a class="review-link" href="./SPECIFICATION.md" target="_blank">Engineer specification</a>
+</div></header>
+<div id="note" role="status">Start with Tournament 14 Overview. Compare at the same width, theme and language. No backend writes are permitted in this preview.</div>
+<main id="stage"><div class="canvas" id="canvas"><iframe id="baseline" title="Before: existing CueArena UI"></iframe><iframe id="proposal" title="After: proposed minimal CueArena refinement" hidden></iframe></div></main>
+<aside class="help"><h2>What this comparison proves</h2><p>The header, artwork, hero, navigation, colors, typography, card styling and page placements come directly from the working application. The proposal adjusts card sizing, clipping, label/value alignment, long-name wrapping and repeated fixture density. Operational controls stay in their existing locations; write requests are blocked.</p><p>Use the screen selector to keep both versions on the same tab. Each frame has its own local navigation and scroll position. Switching theme/language here changes only the preview. Organizer screens require the existing signed-in session; failed requests retain the application’s error state. No sample players or missing fixtures are generated.</p><p>Listing pages, dashboard, organizer Tournament views and registration views are reference comparisons where no CSS change is proposed yet. Their data mapping corrections and acceptance criteria are specified separately. This preview runs through the existing Vite development server; it is not a production entry.</p></aside>
+<script type="module">
+const screens = [
+ ['Public Tournament','Tournament listing','/tournaments'],
+ ...['overview','bracket','matches','players','schedule'].map(tab=>['Public Tournament',`Tournament 14 · ${tab}`,`/tournaments/14${tab==='overview'?'':`?tab=${tab}`}`]),
+ ['Public League','League listing','/leagues'],
+ ...['overview','standings','matches','players'].map(tab=>['Public League',`League 15 · ${tab}`,`/leagues/15?tab=${tab}`]),
+ ['Public League','League 11 · 780 fixtures','/leagues/11?tab=matches'],
+ ['Organizer','Dashboard','/organizer'],['Organizer','Tournament listing','/organizer/tournaments'],['Organizer','League listing','/organizer/leagues'],['Organizer','All matches','/organizer/matches'],
+ ...[['overview',''],['matches','/matches'],['players','/players'],['bracket / seeding','/seeding'],['venues','/venues']].map(([tab,suffix])=>['Organizer',`Tournament 14 · ${tab}`,`/organizer/tournaments/14${suffix}`]),
+ ...[['overview',''],['standings','/standings'],['matches','/matches'],['players','/players'],['venues','/venues']].map(([tab,suffix])=>['Organizer',`League 15 · ${tab}`,`/organizer/leagues/15${suffix}`]),
+ ['Organizer','League 11 · 780 matches / 39 rounds','/organizer/leagues/11/matches'],['Organizer','League 11 · standings','/organizer/leagues/11/standings']
+];
+const $ = id => document.getElementById(id);
+for(const group of [...new Set(screens.map(s=>s[0]))]){
+ const optgroup=document.createElement('optgroup');optgroup.label=group;
+ for(const [section,label,route] of screens.filter(s=>s[0]===group)){
+   const option=document.createElement('option');option.value=route;option.textContent=label;optgroup.append(option);
+ } $('screen').append(optgroup);
+}
+const initial=new URLSearchParams(location.search);$('screen').value=initial.get('route')||'/tournaments/14';
+let version='before';
+function settings(){return {type:'cuearena-preview-settings',theme:$('theme').value,locale:$('locale').value};}
+function load(){
+ for(const [id,v] of [['baseline','before'],['proposal','after']]){
+   const query=new URLSearchParams({route:$('screen').value,version:v,theme:$('theme').value,locale:$('locale').value});
+   $(id).src=`./frame.html?${query}`;
+ }
+ const url=new URL(location.href);url.searchParams.set('route',$('screen').value);history.replaceState(null,'',url);
+}
+function show(v){version=v;$('baseline').hidden=v!=='before';$('proposal').hidden=v!=='after';$('before').setAttribute('aria-pressed',v==='before');$('after').setAttribute('aria-pressed',v==='after');}
+$('before').onclick=()=>show('before');$('after').onclick=()=>show('after');$('screen').onchange=load;
+$('width').onchange=()=>{$('canvas').style.width=$('width').value==='fit'?'100%':`${$('width').value}px`;};
+for(const id of ['theme','locale'])$(id).onchange=()=>{for(const frame of [$('baseline'),$('proposal')])frame.contentWindow.postMessage(settings(),location.origin);};
+window.addEventListener('message',event=>{
+ if(event.origin!==location.origin||![$('baseline').contentWindow,$('proposal').contentWindow].includes(event.source))return;
+ if(event.data?.type==='cuearena-preview-ready')event.source.postMessage(settings(),location.origin);
+ if(event.data?.type==='cuearena-preview-note')$('note').textContent=event.data.message;
+});load();
+</script></body></html>

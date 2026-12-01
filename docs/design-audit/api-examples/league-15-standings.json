@@ -1,0 +1,138 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "League standings retrieved successfully",
+  "data": {
+    "competition": {
+      "id": 15,
+      "name": "CueArena Round Robin E2E Test — 4 Players",
+      "type": "league",
+      "process_status": "completed",
+      "rounds": 3
+    },
+    "standings": {
+      "total": 4,
+      "count": 4,
+      "per_page": 50,
+      "current_page": 1,
+      "total_pages": 1,
+      "last_page": 1,
+      "data": [
+        {
+          "position": 1,
+          "player_id": 3,
+          "played": 3,
+          "won": 2,
+          "lost": 1,
+          "points": 4,
+          "units_won": 2,
+          "units_lost": 0,
+          "unit_difference": 2,
+          "scored_matches": 1,
+          "unscored_completed_matches": 2,
+          "unit_statistics_complete": false,
+          "player": {
+            "id": 3,
+            "name": "Demo Player 01",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 1,
+            "cue_rank": 1
+          }
+        },
+        {
+          "position": 2,
+          "player_id": 5,
+          "played": 3,
+          "won": 2,
+          "lost": 1,
+          "points": 4,
+          "units_won": 2,
+          "units_lost": 1,
+          "unit_difference": 1,
+          "scored_matches": 1,
+          "unscored_completed_matches": 2,
+          "unit_statistics_complete": false,
+          "player": {
+            "id": 5,
+            "name": "Demo Player 03",
+            "image": null,
+            "city": "Giza",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 3,
+            "cue_rank": 3
+          }
+        },
+        {
+          "position": 3,
+          "player_id": 6,
+          "played": 3,
+          "won": 2,
+          "lost": 1,
+          "points": 4,
+          "units_won": 0,
+          "units_lost": 2,
+          "unit_difference": -2,
+          "scored_matches": 1,
+          "unscored_completed_matches": 2,
+          "unit_statistics_complete": false,
+          "player": {
+            "id": 6,
+            "name": "Demo Player 04",
+            "image": null,
+            "city": "Mansoura",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 4,
+            "cue_rank": 4
+          }
+        },
+        {
+          "position": 4,
+          "player_id": 4,
+          "played": 3,
+          "won": 0,
+          "lost": 3,
+          "points": 0,
+          "units_won": 1,
+          "units_lost": 2,
+          "unit_difference": -1,
+          "scored_matches": 1,
+          "unscored_completed_matches": 2,
+          "unit_statistics_complete": false,
+          "player": {
+            "id": 4,
+            "name": "Demo Player 02",
+            "image": null,
+            "city": "Alexandria",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 2,
+            "cue_rank": 2
+          }
+        }
+      ]
+    }
+  }
+}

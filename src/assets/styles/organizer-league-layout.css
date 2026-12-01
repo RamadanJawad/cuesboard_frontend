@@ -1,0 +1,171 @@
+/* Group the overview by purpose: facts, controls, schedule, then activity. */
+.org-league-view--overview .org-league-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 14px;
+  align-items: stretch;
+}
+
+@media (min-width: 1281px) {
+  .org-league-view--overview .org-league-overview-grid > :is(
+    .org-league-overview-details,
+    .org-registration-summary,
+    .org-league-overview-venues,
+    .org-league-overview-schedule
+  ) { grid-column: span 6; }
+
+  .org-league-view--overview .org-league-overview-grid > .org-league-overview-rules { grid-column: span 8; }
+  .org-league-view--overview .org-league-overview-grid > .org-tour-payment { grid-column: span 4; }
+
+  .org-league-view--overview .org-league-overview-grid > :is(
+    .org-tour-activity,
+    .org-league-overview-fixtures,
+    .org-league-overview-standings,
+    .org-league-overview-tags,
+    .org-league-overview-links,
+    .org-league-overview-documents
+  ) { grid-column: span 4; }
+
+  .org-league-view--overview .org-league-overview-grid > :is(
+    .org-league-overview-notes,
+    .org-league-overview-resources
+  ) { grid-column: 1 / -1; }
+}
+
+@media (min-width: 621px) and (max-width: 1280px) {
+  .org-league-view--overview .org-league-overview-grid > :is(
+    .org-league-overview-details,
+    .org-registration-summary,
+    .org-league-overview-rules,
+    .org-tour-payment,
+    .org-league-overview-venues,
+    .org-league-overview-schedule,
+    .org-league-overview-extra,
+    .org-league-overview-fixtures,
+    .org-league-overview-standings
+  ) { grid-column: span 6; }
+
+  .org-league-view--overview .org-league-overview-grid > .org-league-overview-rules { grid-column: span 8; }
+  .org-league-view--overview .org-league-overview-grid > .org-tour-payment { grid-column: span 4; }
+
+  .org-league-view--overview .org-league-overview-grid > :is(
+    .org-tour-activity,
+    .org-league-overview-resources,
+    .org-league-overview-notes
+  ) { grid-column: 1 / -1; }
+}
+
+@media (max-width: 900px) {
+  .org-league-view .org-tour-detail-hero {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .org-league-view .org-tour-detail-hero__art {
+    min-height: clamp(170px, 24vw, 220px);
+  }
+
+  .org-league-view .org-tour-detail-hero__heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .org-league-view .org-tour-detail-hero__actions {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .org-league-view .org-tour-meta-item strong {
+    white-space: normal;
+  }
+
+  .org-league-view--overview .org-league-overview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .org-league-view--overview .org-league-overview-grid > :is(
+    .org-league-overview-details,
+    .org-registration-summary,
+    .org-tour-rules,
+    .org-tour-payment,
+    .org-tour-venues,
+    .org-tour-schedule,
+    .org-league-overview-fixtures,
+    .org-league-overview-standings,
+    .org-league-overview-extra
+  ) { grid-column: span 1; }
+
+  .org-league-view--overview .org-league-overview-grid > :is(
+    .org-league-overview-details,
+    .org-registration-summary
+  ) { grid-column: 1 / -1; }
+
+  .org-league-view--overview .org-league-overview-grid > :is(
+    .org-tour-activity,
+    .org-league-overview-resources,
+    .org-league-overview-notes
+  ) { grid-column: 1 / -1; }
+}
+
+@media (max-width: 620px) {
+  .org-league-view--overview .org-league-overview-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .org-league-view--overview .org-league-overview-grid > * { grid-column: 1 / -1; }
+}
+
+/* Keep recorded results and their actions legible inside the horizontally
+   scrollable fixture table at tablet and phone widths. */
+.org-league-view--matches .org-league-match-table {
+  min-width: 1020px;
+}
+
+.org-league-view--matches .org-league-match-table th:first-child,
+.org-league-view--matches .org-league-match-table td:first-child { width: 7%; }
+.org-league-view--matches .org-league-match-table th:nth-child(2),
+.org-league-view--matches .org-league-match-table td:nth-child(2) { width: 12%; }
+.org-league-view--matches .org-league-match-table th:nth-child(3),
+.org-league-view--matches .org-league-match-table td:nth-child(3) { width: 23%; }
+.org-league-view--matches .org-league-match-table th:nth-child(4),
+.org-league-view--matches .org-league-match-table td:nth-child(4) { width: 18%; }
+.org-league-view--matches .org-league-match-table th:nth-child(5),
+.org-league-view--matches .org-league-match-table td:nth-child(5) { width: 11%; }
+.org-league-view--matches .org-league-match-table th:nth-child(6),
+.org-league-view--matches .org-league-match-table td:nth-child(6) { width: 15%; text-align: start; }
+.org-league-view--matches .org-league-match-table th:nth-child(7),
+.org-league-view--matches .org-league-match-table td:nth-child(7) { width: 14%; text-align: center; }
+
+.org-league-view--matches .org-league-match-table .org-match-score-note {
+  min-width: 0;
+  display: grid;
+  gap: 2px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.org-league-view--matches .org-league-match-table .org-match-score-note strong {
+  color: var(--text-primary);
+  font-size: 9px;
+}
+
+.org-league-view--matches .org-league-match-table .org-match-score-note small {
+  color: var(--text-muted);
+  font-size: 8px;
+  line-height: 1.35;
+  white-space: normal;
+}
+
+.org-league-view--matches .org-league-match-table .org-match-actions-cell > .org-match-action {
+  width: auto;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 26px;
+  height: auto;
+  margin: 2px;
+  padding-inline: 5px;
+  font-size: 8px;
+  line-height: 1.2;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

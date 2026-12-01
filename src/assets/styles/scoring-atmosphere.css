@@ -1,0 +1,227 @@
+/* Dedicated scoring environment. Decorative layers contain no photography. */
+:root {
+  --scoring-arena-main: #481629;
+  --scoring-arena-darker: #32111F;
+  --scoring-arena-support: #752B45;
+  --scoring-arena-ivory: #FFF9FA;
+  --scoring-arena-muted: #E8DADF;
+  --scoring-arena-gold: var(--accent-primary);
+  --scoring-arena-edge: var(--accent-primary);
+  --scoring-arena-background:
+    radial-gradient(ellipse at 50% 100%, color-mix(in srgb, var(--scoring-arena-support) 34%, transparent), transparent 60%),
+    radial-gradient(ellipse at 10% 5%, color-mix(in srgb, var(--scoring-arena-support) 22%, transparent), transparent 45%),
+    linear-gradient(135deg, var(--scoring-arena-main), var(--scoring-arena-darker) 48%, var(--scoring-arena-main));
+  --scoring-arena-player:
+    linear-gradient(140deg, var(--scoring-arena-support), var(--scoring-arena-darker));
+  --scoring-arena-player-selected:
+    radial-gradient(ellipse at 50% 10%, color-mix(in srgb, var(--scoring-arena-support) 42%, transparent), transparent 70%),
+    linear-gradient(140deg, var(--scoring-arena-main), var(--scoring-arena-darker));
+  --scoring-arena-dock:
+    radial-gradient(ellipse at 20% 0%, color-mix(in srgb, var(--scoring-arena-support) 24%, transparent), transparent 60%),
+    linear-gradient(120deg, var(--scoring-arena-main), var(--scoring-arena-darker));
+  --scoring-arena-control:
+    linear-gradient(145deg, var(--scoring-arena-support), var(--scoring-arena-darker));
+  --scoring-arena-button:
+    linear-gradient(180deg, var(--scoring-arena-support), var(--scoring-arena-main) 58%, var(--scoring-arena-darker));
+  --scoring-arena-button-hover:
+    linear-gradient(180deg, var(--scoring-arena-main), var(--scoring-arena-darker));
+  --scoring-arena-modal:
+    radial-gradient(ellipse at 0 0, color-mix(in srgb, var(--scoring-arena-support) 30%, transparent), transparent 65%),
+    linear-gradient(135deg, var(--scoring-arena-main), var(--scoring-arena-darker));
+  --scoring-arena-confirm: linear-gradient(145deg, var(--scoring-arena-main), var(--scoring-arena-darker));
+}
+
+:root .score-page.app-page,
+:root .shared-scoring-page.app-page {
+  --scoring-canvas: var(--scoring-arena-darker);
+  --scoring-depth: var(--scoring-arena-darker);
+  --scoring-burgundy: var(--scoring-arena-main);
+  --scoring-light: var(--scoring-arena-support);
+  --scoring-ivory: var(--scoring-arena-ivory);
+  --scoring-muted: var(--scoring-arena-muted);
+  --scoring-edge: var(--scoring-arena-edge);
+  --scoring-text: var(--scoring-arena-gold);
+  --scoring-fill: var(--scoring-arena-support);
+  position: relative;
+  isolation: isolate;
+  color: var(--scoring-ivory);
+  background:
+    radial-gradient(ellipse at 50% 18%, color-mix(in srgb, var(--scoring-arena-support) 24%, transparent), transparent 52%),
+    radial-gradient(ellipse at 8% 45%, color-mix(in srgb, var(--scoring-arena-support) 34%, transparent), transparent 48%),
+    radial-gradient(ellipse at 94% 72%, color-mix(in srgb, var(--scoring-arena-main) 27%, transparent), transparent 45%),
+    linear-gradient(150deg, var(--scoring-arena-darker), var(--scoring-arena-main) 48%, var(--scoring-arena-darker) 78%, var(--scoring-arena-darker));
+  --text-primary: var(--scoring-ivory);
+  --text-secondary: var(--scoring-muted);
+  --text-muted: #bea4ad;
+  --surface-1: var(--scoring-arena-darker);
+  --surface-2: var(--scoring-arena-main);
+  --surface-3: var(--scoring-arena-support);
+  --border-subtle: color-mix(in srgb, var(--scoring-arena-support) 45%, transparent);
+  --border-strong: var(--scoring-arena-edge);
+}
+.score-page::before,
+.shared-scoring-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 50% 35%, transparent 25%, #050409a6 100%),
+    linear-gradient(115deg, transparent 23%, color-mix(in srgb, var(--scoring-text) 2%, transparent) 23.1%, transparent 44%),
+    linear-gradient(65deg, transparent 61%, color-mix(in srgb, var(--scoring-text) 2%, transparent) 61.1%, transparent 82%);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--scoring-text) 13%, transparent);
+}
+.score-page .score-topbar { border-bottom-color:color-mix(in srgb, var(--scoring-edge) 20%, transparent); }
+.score-page .score-brand,
+.shared-scoring-page .shared-scoring-brand { color:var(--scoring-ivory); }
+.score-page .score-brand span,
+.shared-scoring-page .shared-scoring-brand span { color:var(--scoring-arena-gold); }
+.score-page .score-back { color:var(--scoring-muted); }
+.score-page .score-share,
+.shared-scoring-page .shared-fullscreen { color:var(--scoring-ivory); border-color:var(--scoring-edge); background:#1a0b13aa; box-shadow:inset 0 1px 0 color-mix(in srgb, var(--scoring-text) 20%, transparent); }
+.score-page .score-top-meta { color:var(--scoring-muted); }
+.score-page .score-draft,
+.shared-scoring-page .score-draft { background:var(--scoring-arena-background); box-shadow:0 24px 70px #0004,inset 0 1px 0 color-mix(in srgb, var(--scoring-arena-gold) 20%, transparent); }
+.score-page .score-mode,
+.score-page .score-next-unit { background:var(--scoring-arena-dock); color:var(--scoring-ivory); border-color:color-mix(in srgb, var(--scoring-edge) 30%, transparent); }
+.score-page .score-mode button { color:var(--scoring-muted); }
+.score-page .score-mode button.is-active { color:var(--scoring-arena-ivory); background:var(--scoring-arena-button); border-color:var(--scoring-arena-edge); }
+.shared-scoring-page .shared-scoring-header { border-color:color-mix(in srgb, var(--scoring-edge) 27%, transparent); }
+.shared-scoring-page .shared-scoring-unit { color:var(--scoring-muted); background:transparent; }
+.shared-scoring-page .shared-scoring-state h1 { color:var(--scoring-ivory); }
+.shared-scoring-page .shared-scoring-state p { color:var(--scoring-muted); }
+.shared-scoring-page .shared-scoring-final { color:var(--scoring-arena-ivory); background:var(--scoring-arena-dock); border-color:var(--scoring-arena-edge); }
+@media (prefers-reduced-motion: no-preference) {
+ .score-page .score-share,.shared-scoring-page .shared-fullscreen { transition:background-color 160ms ease,border-color 160ms ease; }
+}
+:root .score-page .score-live { color:#ff91a8; background:#8d183442; }
+:root .score-page .score-live.is-ready { color:#bce9ca; background:#17492c66; }
+:root .score-page .score-live.is-preview { color:var(--scoring-muted); background:#ffffff0a; }
+
+/* Fullscreen terminal uses the display, rather than the normal page gutters. */
+:root:fullscreen .shared-scoring-page.app-page {
+  width:100%;
+  min-height:100dvh;
+  padding:0;
+}
+:root:fullscreen .shared-scoring-page .shared-scoring-shell {
+  width:100%;
+  max-width:none;
+  min-height:100dvh;
+  margin:0;
+}
+:root:fullscreen .shared-scoring-page .shared-scoring-header {
+  margin:0;
+  padding:12px 20px;
+  min-height:64px;
+}
+:root:fullscreen .shared-scoring-page .shared-scoring-context {
+  margin:0;
+  padding:10px 20px;
+}
+:root:fullscreen .shared-scoring-page .score-draft {
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  border-radius:0;
+  border-inline:0;
+  border-bottom:0;
+}
+:root:fullscreen .shared-scoring-page .score-draft__players {
+  flex:1;
+  min-height:0;
+}
+:root:fullscreen .shared-scoring-page .score-draft__player {
+  min-height:0;
+}
+:root:fullscreen .shared-scoring-page .shared-scoring-state {
+  flex:1;
+}
+@media(max-width:700px) {
+  :root:fullscreen .shared-scoring-page .shared-scoring-header { padding:10px 12px; }
+  :root:fullscreen .shared-scoring-page .shared-scoring-context { padding:8px 12px; }
+}
+:root:fullscreen { padding:0; margin:0; }
+
+/* Reference canvas geometry: 1672 × 941. */
+:root .shared-scoring-page.app-page { padding:20px 30px 24px; }
+:root .shared-scoring-page .shared-scoring-shell { width:100%; max-width:1672px; margin-inline:auto; }
+:root .shared-scoring-page .shared-scoring-header { position:relative; justify-content:flex-end; min-height:72px; padding:0 0 12px; border:0; margin:0; }
+:root .shared-scoring-page .shared-scoring-brand { position:absolute; inset-inline-start:50%; transform:translateX(-50%); margin:0; font:700 clamp(32px,3.5vw,58px)/1 Georgia,'Times New Roman',serif; letter-spacing:-.04em; }
+:root .shared-scoring-page .shared-scoring-context { position:relative; justify-content:center; padding:4px 110px 20px; margin:0; text-align:center; }
+:root .shared-scoring-page .shared-scoring-context h1 { display:block; color:var(--scoring-text); font:700 clamp(20px,2vw,32px)/1.2 Georgia,'Times New Roman',serif; }
+:root .shared-scoring-page .shared-scoring-context p { margin-top:8px; justify-content:center; font-size:12px; }
+:root .shared-scoring-page .shared-scoring-unit { display:none; }
+:root .shared-scoring-page .shared-fullscreen { border-radius:50%; width:54px; height:54px; }
+:root .shared-scoring-page .shared-scoring-status { margin-inline-start:12px; }
+:root :is(.shared-scoring-page,.score-page) .score-draft { border:0; border-radius:0; box-shadow:none; background:var(--scoring-arena-background); overflow:visible; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__players { min-height:clamp(360px,58dvh,550px); padding:0; grid-template-columns:minmax(0,1fr) minmax(210px,.65fr) minmax(0,1fr); }
+:root :is(.shared-scoring-page,.score-page) .score-draft__player { min-height:inherit; padding:28px 28px 26px; background:var(--scoring-arena-player); }
+:root :is(.shared-scoring-page,.score-page) .score-draft__player.is-selected { background:var(--scoring-arena-player-selected); box-shadow:inset 0 2px 0 var(--scoring-arena-gold),inset 0 -1px 0 var(--scoring-arena-edge); }
+:root :is(.shared-scoring-page,.score-page) .score-draft__player-head { gap:20px; align-items:center; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__portrait { width:clamp(76px,9vw,145px); height:clamp(76px,9vw,145px); border-width:3px; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__player-name { font-size:clamp(24px,2.8vw,46px); line-height:1.15; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__score { font-size:clamp(130px,16vw,270px); font-weight:750; line-height:.95; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__match-context { justify-content:space-between; padding:28px 8px 60px; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__match-context>strong { display:none; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__match-context>span:first-child { font-size:28px; font-weight:650; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__match-context>span:last-child:not(:first-child) { border:1px solid var(--scoring-arena-edge); border-radius:70px; min-width:190px; padding:24px 20px; color:var(--scoring-arena-gold); font:700 24px/1.2 Georgia,'Times New Roman',serif; background:var(--scoring-arena-darker); box-shadow:inset 0 1px 0 color-mix(in srgb, var(--scoring-arena-gold) 27%, transparent); }
+:root :is(.shared-scoring-page,.score-page) .score-draft__interaction { margin-top:28px; border:1px solid var(--scoring-arena-edge); border-radius:20px; padding:18px 24px; background:var(--scoring-arena-dock); box-shadow:inset 0 1px 0 color-mix(in srgb, var(--scoring-arena-gold) 33%, transparent),0 12px 38px #0005; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__control-wrap { margin:0; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__adjusting { font-size:15px; margin-bottom:10px; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__submit-area { margin-top:10px; }
+:root :is(.shared-scoring-page,.score-page) .score-draft__submit { min-height:50px; }
+@media(max-width:800px) {
+ :root .shared-scoring-page.app-page { padding:14px 12px; }
+ :root .shared-scoring-page .shared-scoring-header { min-height:60px; }
+ :root .shared-scoring-page .shared-scoring-brand { font-size:32px; }
+ :root .shared-scoring-page .shared-scoring-status { font-size:9px; padding:6px; }
+ :root .shared-scoring-page .shared-fullscreen { width:38px; height:38px; }
+ :root .shared-scoring-page .shared-scoring-context { padding:8px 0 18px; }
+ :root :is(.shared-scoring-page,.score-page) .score-draft__players { grid-template-columns:repeat(2,minmax(0,1fr)); padding-top:70px; min-height:0; }
+ :root :is(.shared-scoring-page,.score-page) .score-draft__match-context { padding:12px; justify-content:center; gap:7px; height:70px; }
+ :root :is(.shared-scoring-page,.score-page) .score-draft__match-context>span:first-child { font-size:16px; }
+ :root :is(.shared-scoring-page,.score-page) .score-draft__match-context>span:last-child:not(:first-child) { display:block; border:0; min-width:0; padding:0; font-size:14px; background:transparent; box-shadow:none; }
+ :root :is(.shared-scoring-page,.score-page) .score-draft__player { min-height:260px; padding:18px 10px; }
+ :root :is(.shared-scoring-page,.score-page) .score-draft__portrait { width:54px; height:54px; }
+ :root :is(.shared-scoring-page,.score-page) .score-draft__player-name { font-size:19px; }
+ :root :is(.shared-scoring-page,.score-page) .score-draft__score { font-size:100px; }
+ :root :is(.shared-scoring-page,.score-page) .score-draft__interaction { margin-top:14px; padding:16px 12px; }
+}
+:root .score-page .score-draft__match-context>strong { display:block; }
+
+/* Organizer reference 01: center command console between opposing scores. */
+@media(min-width:1100px) {
+ :root .score-page.app-page { padding:18px 30px 24px; }
+ :root .score-page .score-topbar { position:relative; grid-template-columns:1fr auto 1fr; grid-template-areas:'back title share' 'meta meta meta'; row-gap:16px; margin-bottom:12px; padding-bottom:10px; border:0; }
+ :root .score-page .score-heading { justify-content:center; }
+ :root .score-page .score-brand { font-size:52px; }
+ :root .score-page .score-heading h1 { display:none; }
+ :root .score-page .score-share { justify-self:end; }
+ :root .score-page .score-top-meta { justify-content:center; }
+ :root .score-page .score-draft { position:relative; min-height:650px; border:0; border-radius:0; overflow:visible; background:transparent; box-shadow:none; }
+ :root .score-page .score-draft__players { display:grid; grid-template-columns:minmax(0,1fr) minmax(350px,.9fr) minmax(0,1fr); min-height:540px; }
+ :root .score-page .score-draft__player { min-height:540px; padding:30px 20px 90px; }
+ :root .score-page .score-draft__player.is-selected { padding:30px 20px 90px; }
+ :root .score-page .score-draft__player-head { gap:16px; }
+ :root .score-page .score-draft__portrait { width:100px; height:100px; }
+ :root .score-page .score-draft__player-name { font-size:34px; }
+ :root .score-page .score-draft__score { font-size:190px; }
+ :root .score-page .score-draft__match-context { justify-content:flex-start; gap:8px; padding:12px; }
+ :root .score-page .score-draft__match-context>strong { display:none; }
+ :root .score-page .score-draft__match-context>span:first-child { font-size:16px; }
+ :root .score-page .score-draft__match-context>span:last-child { padding:4px 26px; border:0; border-radius:0; font-size:28px; background:transparent; box-shadow:none; }
+ :root .score-page .score-draft__interaction { position:absolute; inset-inline-start:50%; transform:translateX(-50%); inset-block-start:130px; width:clamp(350px,28vw,445px); margin:0; padding:20px 22px 22px; border:1px solid var(--scoring-arena-edge); border-radius:18px; background:var(--scoring-arena-dock); box-shadow:inset 0 1px 0 color-mix(in srgb, var(--scoring-arena-gold) 33%, transparent),0 18px 40px #0006; }
+ :root .score-page .score-draft__adjusting { margin:0 0 18px; font:700 21px/1.3 Georgia,'Times New Roman',serif; }
+ :root .score-page .score-draft__controls { width:100%; grid-template-columns:80px minmax(70px,1fr) 80px; gap:16px; }
+ :root .score-page .score-draft__adjust { width:80px; height:76px; }
+ :root .score-page .score-draft__unit { min-height:76px; justify-content:center; border:1px solid #ffffff0d; border-radius:12px; background:#ffffff05; }
+ :root .score-page .score-draft__submit-area { gap:14px; margin-top:18px; }
+ :root .score-page .score-draft__draft-summary { width:100%; min-height:58px; padding:10px; border:1px solid #ffffff0a; border-radius:12px; background:#ffffff03; }
+ :root .score-page .score-draft__submit { width:100%; min-height:56px; font-size:18px; }
+ :root .score-page .score-mode { justify-content:center; margin-top:16px; padding:12px; background:var(--scoring-arena-dock); border:1px solid color-mix(in srgb, var(--scoring-arena-edge) 40%, transparent); }
+ :root .score-page .score-mode__label { display:none; }
+ :root .score-page .score-mode button { min-width:190px; min-height:46px; }
+ :root .score-page .score-next-unit { width:min(100%,720px); margin:0 auto 12px; }
+}

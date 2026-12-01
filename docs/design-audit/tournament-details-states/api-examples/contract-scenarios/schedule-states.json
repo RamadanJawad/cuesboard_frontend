@@ -1,0 +1,282 @@
+{
+  "evidence": "SYNTHETIC SCENARIO — BASED ON VERIFIED API CONTRACT",
+  "competitionTimezone": "Africa/Cairo",
+  "matches": {
+    "code": 200,
+    "success": 1,
+    "status": 1,
+    "errors": null,
+    "message": "Competition matches retrieved successfully",
+    "data": {
+      "total": 5,
+      "count": 5,
+      "per_page": 50,
+      "current_page": 1,
+      "total_pages": 1,
+      "last_page": 1,
+      "data": [
+        {
+          "id": 701,
+          "competition_id": 9003,
+          "match_number": 1,
+          "round_number": 1,
+          "round_type": "quarter_final",
+          "bracket_side": "winners",
+          "status": "ready",
+          "player_1_id": 101,
+          "player_1": {
+            "id": 101,
+            "name": "Player A",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            }
+          },
+          "player_2_id": 102,
+          "player_2": {
+            "id": 102,
+            "name": "Player B",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            }
+          },
+          "player_1_score": 0,
+          "player_2_score": 0,
+          "winner_id": null,
+          "loser_id": null,
+          "result_type": "none",
+          "has_recorded_score": false,
+          "scheduled_at": "2027-05-12T08:00:00.000000Z",
+          "timezone": "Africa/Cairo",
+          "venue": {
+            "id": 41,
+            "name": "Corner Pocket Sports Club",
+            "city": "Cairo"
+          },
+          "table_number": "1",
+          "winner_next_match_number": null,
+          "loser_next_match_number": null,
+          "player_1_source_match_id": null,
+          "player_1_source_result": null,
+          "player_2_source_match_id": null,
+          "player_2_source_result": null
+        },
+        {
+          "id": 702,
+          "competition_id": 9003,
+          "match_number": 2,
+          "round_number": 1,
+          "round_type": "quarter_final",
+          "bracket_side": "winners",
+          "status": "ready",
+          "player_1_id": 103,
+          "player_1": {
+            "id": 103,
+            "name": "Player C",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            }
+          },
+          "player_2_id": 104,
+          "player_2": {
+            "id": 104,
+            "name": "Player D",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            }
+          },
+          "player_1_score": 0,
+          "player_2_score": 0,
+          "winner_id": null,
+          "loser_id": null,
+          "result_type": "none",
+          "has_recorded_score": false,
+          "scheduled_at": "2027-05-12T10:00:00.000000Z",
+          "timezone": "Africa/Cairo",
+          "venue": {
+            "id": 42,
+            "name": "CueArena Annex",
+            "city": "Giza"
+          },
+          "table_number": "3",
+          "winner_next_match_number": null,
+          "loser_next_match_number": null,
+          "player_1_source_match_id": null,
+          "player_1_source_result": null,
+          "player_2_source_match_id": null,
+          "player_2_source_result": null
+        },
+        {
+          "id": 703,
+          "competition_id": 9003,
+          "match_number": 3,
+          "round_number": 1,
+          "round_type": "quarter_final",
+          "bracket_side": "losers",
+          "status": "waiting_for_players",
+          "player_1_id": 101,
+          "player_1": {
+            "id": 101,
+            "name": "Player A",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            }
+          },
+          "player_2_id": null,
+          "player_2": null,
+          "player_1_score": 0,
+          "player_2_score": 0,
+          "winner_id": null,
+          "loser_id": null,
+          "result_type": "none",
+          "has_recorded_score": false,
+          "scheduled_at": "2027-05-13T09:00:00.000000Z",
+          "timezone": "Africa/Cairo",
+          "venue": {
+            "id": 41,
+            "name": "Corner Pocket Sports Club",
+            "city": "Cairo"
+          },
+          "table_number": null,
+          "winner_next_match_number": null,
+          "loser_next_match_number": null,
+          "player_1_source_match_id": null,
+          "player_1_source_result": null,
+          "player_2_source_match_id": null,
+          "player_2_source_result": null
+        },
+        {
+          "id": 704,
+          "competition_id": 9003,
+          "match_number": 4,
+          "round_number": 2,
+          "round_type": "semi_final",
+          "bracket_side": "winners",
+          "status": "completed",
+          "player_1_id": 101,
+          "player_1": {
+            "id": 101,
+            "name": "Player A",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            }
+          },
+          "player_2_id": 102,
+          "player_2": {
+            "id": 102,
+            "name": "Player B",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            }
+          },
+          "player_1_score": 5,
+          "player_2_score": 3,
+          "winner_id": 101,
+          "loser_id": 102,
+          "result_type": "recorded_units",
+          "has_recorded_score": true,
+          "scheduled_at": "2027-05-13T12:00:00.000000Z",
+          "timezone": "Africa/Cairo",
+          "venue": {
+            "id": 42,
+            "name": "CueArena Annex",
+            "city": "Giza"
+          },
+          "table_number": "4",
+          "winner_next_match_number": null,
+          "loser_next_match_number": null,
+          "player_1_source_match_id": null,
+          "player_1_source_result": null,
+          "player_2_source_match_id": null,
+          "player_2_source_result": null
+        },
+        {
+          "id": 705,
+          "competition_id": 9003,
+          "match_number": 5,
+          "round_number": 2,
+          "round_type": "semi_final",
+          "bracket_side": "losers",
+          "status": "completed",
+          "player_1_id": 103,
+          "player_1": {
+            "id": 103,
+            "name": "Player C",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            }
+          },
+          "player_2_id": 104,
+          "player_2": {
+            "id": 104,
+            "name": "Player D",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            }
+          },
+          "player_1_score": 0,
+          "player_2_score": 0,
+          "winner_id": 103,
+          "loser_id": 104,
+          "result_type": "winner_only",
+          "has_recorded_score": false,
+          "scheduled_at": null,
+          "timezone": "Africa/Cairo",
+          "venue": null,
+          "table_number": null,
+          "winner_next_match_number": null,
+          "loser_next_match_number": null,
+          "player_1_source_match_id": null,
+          "player_1_source_result": null,
+          "player_2_source_match_id": null,
+          "player_2_source_result": null
+        }
+      ]
+    }
+  },
+  "note": "Rows cover two venues, same-date grouping, a later date, scheduled upcoming, scheduled completed, and completed unscheduled. Timestamps are synthetic examples, not real event times."
+}

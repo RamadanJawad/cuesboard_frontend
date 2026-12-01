@@ -1,0 +1,99 @@
+{
+  "verified_on": "2026-10-17",
+  "source": "Successful public development API GET responses; no writes",
+  "competitions": {
+    "14": {
+      "process_status": "completed",
+      "format": "double_elimination",
+      "currency": "EGP",
+      "max_players": 8,
+      "rounds": null,
+      "approved_players": 8,
+      "matches_total": 13,
+      "matches_in_checked_page": 13,
+      "api_pages": 1,
+      "api_page_size": 50,
+      "checked_page_result_types": {
+        "recorded_units": 2,
+        "winner_only": 11
+      },
+      "checked_page_completed": 13,
+      "checked_page_scheduled": 4,
+      "terminal_winners": [
+        {
+          "side": "winners",
+          "match_number": 7,
+          "winner_id": 10,
+          "name": "Demo Player 08"
+        },
+        {
+          "side": "losers",
+          "match_number": 13,
+          "winner_id": 9,
+          "name": "Demo Player 07"
+        }
+      ]
+    },
+    "15": {
+      "process_status": "completed",
+      "format": "round_robin",
+      "currency": "GBP",
+      "max_players": 4,
+      "rounds": 3,
+      "approved_players": 4,
+      "matches_total": 6,
+      "matches_in_checked_page": 6,
+      "api_pages": 1,
+      "api_page_size": 50,
+      "checked_page_result_types": {
+        "recorded_units": 2,
+        "winner_only": 4
+      },
+      "checked_page_completed": 6,
+      "checked_page_scheduled": 0,
+      "standings": [
+        {
+          "position": 1,
+          "name": "Demo Player 01",
+          "points": 4,
+          "unit_statistics_complete": false
+        },
+        {
+          "position": 2,
+          "name": "Demo Player 03",
+          "points": 4,
+          "unit_statistics_complete": false
+        },
+        {
+          "position": 3,
+          "name": "Demo Player 04",
+          "points": 4,
+          "unit_statistics_complete": false
+        },
+        {
+          "position": 4,
+          "name": "Demo Player 02",
+          "points": 0,
+          "unit_statistics_complete": false
+        }
+      ]
+    },
+    "11": {
+      "process_status": "in_progress",
+      "format": "round_robin",
+      "currency": "EUR",
+      "max_players": 40,
+      "rounds": 39,
+      "approved_players": 40,
+      "matches_total": 780,
+      "matches_in_checked_page": 50,
+      "api_pages": 16,
+      "api_page_size": 50,
+      "checked_page_result_types": {
+        "none": 50
+      },
+      "checked_page_completed": 0,
+      "checked_page_scheduled": 0
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "League standings retrieved successfully",
+  "data": {
+    "competition": {
+      "id": 9001,
+      "type": "league",
+      "name": "Synthetic Round Robin League",
+      "process_status": "waiting_registration",
+      "rounds": 3,
+      "points_system": {
+        "win": 2,
+        "loss": 0
+      }
+    },
+    "standings": {
+      "total": 0,
+      "count": 0,
+      "per_page": 20,
+      "current_page": 1,
+      "total_pages": 1,
+      "last_page": 1,
+      "data": []
+    }
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "Competitions retrieved successfully",
+  "data": {
+    "total": 3,
+    "count": 3,
+    "per_page": 12,
+    "current_page": 1,
+    "total_pages": 1,
+    "last_page": 1,
+    "data": [
+      {
+        "id": 14,
+        "type": "tournament",
+        "name": "CueArena Double Elimination Recheck 10-Ball",
+        "description": "Development tournament for verifying the updated Double Elimination loser advancement behavior.",
+        "cover": "http://localhost:7000/uploads/competitions/covers/p7C1vjjJ26bIXGXDMUtQBdTzGq0yPF81bzuFBVMN.png",
+        "country": {
+          "id": 68,
+          "name": "Egypt",
+          "iso2": "EG",
+          "flag_emoji": "🇪🇬"
+        },
+        "city": "Cairo",
+        "status": "published",
+        "process_status": "completed",
+        "format": "double_elimination",
+        "game_type": "Pool",
+        "discipline": "10-Ball",
+        "race_to": 2,
+        "max_players": 8,
+        "start_date": "2026-11-15",
+        "end_date": "2026-11-22",
+        "registration_deadline": "2026-11-14",
+        "entry_fee": "0.00",
+        "prize_pool": "0.00",
+        "currency": "EGP",
+        "is_featured": false
+      },
+      {
+        "id": 13,
+        "type": "tournament",
+        "name": "CueArena Double Elimination 10-Ball E2E Test",
+        "description": "Development tournament for verifying Winners Bracket and Losers Bracket progression. Pool / 10-Ball, Race To 2, Winner Break.",
+        "cover": "http://localhost:7000/uploads/competitions/covers/RX1KlBvxCgcy4SgKsekm67tgB8uh9I81CfSUiFLu.png",
+        "country": {
+          "id": 68,
+          "name": "Egypt",
+          "iso2": "EG",
+          "flag_emoji": "🇪🇬"
+        },
+        "city": "Cairo",
+        "status": "published",
+        "process_status": "in_progress",
+        "format": "double_elimination",
+        "game_type": "Pool",
+        "discipline": "10-Ball",
+        "race_to": 2,
+        "max_players": 8,
+        "start_date": "2026-11-01",
+        "end_date": "2026-11-08",
+        "registration_deadline": "2026-10-30",
+        "entry_fee": "0.00",
+        "prize_pool": "0.00",
+        "currency": "EGP",
+        "is_featured": false
+      },
+      {
+        "id": 12,
+        "type": "tournament",
+        "name": "EG Tournament updated",
+        "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation an...",
+        "cover": "http://localhost:7000/uploads/competitions/covers/FCkUGPExfzdePotQuIVyrHIrSfDhTVKq213mDZke.png",
+        "country": {
+          "id": 68,
+          "name": "Egypt",
+          "iso2": "EG",
+          "flag_emoji": "🇪🇬"
+        },
+        "city": "Cairo",
+        "status": "published",
+        "process_status": "in_progress",
+        "format": "single_elimination",
+        "game_type": "Pool",
+        "discipline": "10-Ball",
+        "race_to": 7,
+        "max_players": 32,
+        "start_date": "2026-10-22",
+        "end_date": "2026-10-31",
+        "registration_deadline": "2026-10-16",
+        "entry_fee": "100.00",
+        "prize_pool": "1000.00",
+        "currency": "EUR",
+        "is_featured": false
+      }
+    ]
+  }
+}

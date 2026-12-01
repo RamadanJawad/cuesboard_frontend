@@ -1,0 +1,45 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "Competition approved Players retrieved successfully",
+  "data": {
+    "total": 5,
+    "count": 2,
+    "per_page": 2,
+    "current_page": 1,
+    "total_pages": 3,
+    "last_page": 3,
+    "data": [
+      {
+        "id": 21,
+        "name": "Morgan Chen",
+        "image": null,
+        "city": "Cairo",
+        "country": {
+          "id": 1,
+          "name": "Egypt",
+          "iso2": "EG",
+          "flag_emoji": "🇪🇬"
+        },
+        "international_rank": 0,
+        "cue_rank": 0
+      },
+      {
+        "id": 25,
+        "name": "Sam Lee",
+        "image": "https://example.invalid/players/25.png",
+        "city": "Giza",
+        "country": {
+          "id": 1,
+          "name": "Egypt",
+          "iso2": "EG",
+          "flag_emoji": "🇪🇬"
+        },
+        "international_rank": 12,
+        "cue_rank": 4
+      }
+    ]
+  }
+}

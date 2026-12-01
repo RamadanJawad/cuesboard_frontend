@@ -1,0 +1,106 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "Synthetic scenario — based on verified League API contract",
+  "data": {
+    "id": 9001,
+    "type": "league",
+    "name": "Synthetic Round Robin League — Registration not open yet",
+    "description": "Synthetic example for design coverage; not a live Competition.",
+    "cover": "http://localhost:7000/uploads/competitions/covers/gDYAgNbF5zkqPmYgwF27aVmL57mfAmcT4K03FaIP.png",
+    "country": {
+      "id": 68,
+      "name": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "flag_emoji": "🇪🇬"
+    },
+    "city": "Cairo",
+    "visibility": "public",
+    "status": "published",
+    "process_status": "waiting_registration",
+    "is_featured": false,
+    "game_type": "Pool",
+    "discipline": "10-Ball",
+    "ruleset": "World Pool Rules",
+    "format": "round_robin",
+    "win_condition_type": "race_to",
+    "race_to": 2,
+    "best_of": null,
+    "rounds": 3,
+    "points_system": {
+      "win": "2",
+      "loss": "0"
+    },
+    "handicap": false,
+    "division": "All Levels",
+    "break_format": "winner_break",
+    "max_players": 4,
+    "start_date": "2027-02-15",
+    "end_date": "2027-03-01",
+    "registration_start_date": "2027-02-01",
+    "registration_deadline": "2027-02-14",
+    "timezone": "UTC",
+    "check_in_time": "17:00:00",
+    "first_match_time": "18:00:00",
+    "last_match_time": "21:00:00",
+    "checkout_time": "22:00:00",
+    "estimated_match_value": null,
+    "estimated_match_type": null,
+    "registration_type": "open",
+    "approval_required": true,
+    "entry_fee": "0.00",
+    "prize_pool": "0.00",
+    "currency": "GBP",
+    "prize_notes": "No prize pool for this test league.",
+    "refund_policy": "Registration is free. No payment or refund is due for this League.",
+    "rules": "Pool 10-Ball using World Pool Rules. Matches are Race to 2 racks with Winner Break. The format is a single Round Robin: each approved player faces every other approved player once across three organizational rounds. Fixtures will be generated after the organizer approves all four players.",
+    "dress_type": "Smart casual",
+    "welcome_message": "Welcome to the CueArena four-player Round Robin test League. Register to participate; the organizer will approve players before fixtures are generated.",
+    "support_contact": "test@example.com",
+    "stream_url": null,
+    "season_name": "Round Robin E2E — Oct/Nov 2026",
+    "match_days": [
+      "Tue",
+      "Thu"
+    ],
+    "match_frequency": "Weekly",
+    "break_weeks": 0,
+    "primary_venue_id": 1,
+    "organizer": {
+      "id": 1,
+      "name": "CueArena Club"
+    },
+    "primary_venue": {
+      "id": 1,
+      "name": "Corner Pocket Sports Club",
+      "city": "London",
+      "address": "1 Example Street",
+      "table_count": 12,
+      "latitude": "29.9872200",
+      "longitude": "31.2813910",
+      "country": {
+        "name": "Aruba",
+        "iso2": "AW"
+      }
+    },
+    "venues": [
+      {
+        "id": 1,
+        "name": "Corner Pocket Sports Club",
+        "city": "London",
+        "address": "1 Example Street",
+        "table_count": 12,
+        "notes": null,
+        "country": {
+          "name": "Aruba",
+          "iso2": "AW"
+        }
+      }
+    ],
+    "tags": [],
+    "documents": []
+  }
+}

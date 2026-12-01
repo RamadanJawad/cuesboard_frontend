@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="/images/cueboard-app-icon.png" />
+    <link rel="apple-touch-icon" href="/images/cueboard-app-icon.png" />
+    <meta name="theme-color" content="#F4F2EF" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="application-name" content="CueBoard" />
+    <meta name="apple-mobile-web-app-title" content="CueBoard" />
+    <meta name="description" content="Manage cue sports competitions, live match scoring, registrations, and rankings with CueBoard." />
+    <meta property="og:site_name" content="CueBoard" />
+    <meta property="og:title" content="CueBoard | Competition Management Platform" />
+    <meta property="og:description" content="Manage cue sports competitions, live match scoring, registrations, and rankings with CueBoard." />
+    <meta property="og:image" content="https://cuesboard.com/images/cueboard-app-logo.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://cuesboard.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://cuesboard.com/images/cueboard-app-logo.png" />
+    <meta name="twitter:title" content="CueBoard | Competition Management Platform" />
+    <meta name="twitter:description" content="Manage cue sports competitions, live match scoring, registrations, and rankings with CueBoard." />
+    <script>
+      if (location.pathname === '/auth/facebook/callback') {
+        window.__facebookCallbackFragment = location.hash;
+        history.replaceState(history.state, '', location.pathname + location.search);
+      }
+    </script>
+    <script>
+      document.documentElement.dataset.theme =
+        localStorage.getItem('cuearena-theme') || 'light';
+    </script>
+    <title>CueBoard | Competition Management Platform</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

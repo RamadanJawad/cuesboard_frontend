@@ -1,0 +1,82 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "League standings retrieved successfully",
+  "data": {
+    "competition": {
+      "id": 11,
+      "name": "EG League",
+      "type": "league",
+      "process_status": "in_progress",
+      "rounds": 39
+    },
+    "standings": {
+      "total": 40,
+      "count": 40,
+      "per_page": 50,
+      "current_page": 1,
+      "total_pages": 1,
+      "last_page": 1,
+      "data": [
+        {
+          "position": 1,
+          "player_id": 3,
+          "played": 0,
+          "won": 0,
+          "lost": 0,
+          "points": 0,
+          "units_won": 0,
+          "units_lost": 0,
+          "unit_difference": 0,
+          "scored_matches": 0,
+          "unscored_completed_matches": 0,
+          "unit_statistics_complete": true,
+          "player": {
+            "id": 3,
+            "name": "Demo Player 01",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 1,
+            "cue_rank": 1
+          }
+        },
+        {
+          "position": 2,
+          "player_id": 4,
+          "played": 0,
+          "won": 0,
+          "lost": 0,
+          "points": 0,
+          "units_won": 0,
+          "units_lost": 0,
+          "unit_difference": 0,
+          "scored_matches": 0,
+          "unscored_completed_matches": 0,
+          "unit_statistics_complete": true,
+          "player": {
+            "id": 4,
+            "name": "Demo Player 02",
+            "image": null,
+            "city": "Alexandria",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 2,
+            "cue_rank": 2
+          }
+        }
+      ]
+    }
+  }
+}

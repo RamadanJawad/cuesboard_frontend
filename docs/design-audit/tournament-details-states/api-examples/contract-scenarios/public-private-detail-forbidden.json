@@ -1,0 +1,10 @@
+{
+  "evidence": "CONTRACT EXAMPLE — Postman documented response; private/draft details need the owning Organizer route.",
+  "response": {
+    "code": 403,
+    "status": 0,
+    "errors": null,
+    "message": "This action is unauthorized.",
+    "data": null
+  }
+}

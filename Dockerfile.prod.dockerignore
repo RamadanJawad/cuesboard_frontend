@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+node_modules
+dist
+.pnpm-store
+pnpm-lock.yaml
+test-results
+coverage
+cue
+*.log
+.DS_Store

@@ -1,0 +1,237 @@
+{
+  "evidence": "SYNTHETIC SCENARIO — BASED ON VERIFIED API CONTRACT",
+  "emptyRoster": {
+    "code": 200,
+    "success": 1,
+    "status": 1,
+    "errors": null,
+    "message": "Competition approved Players retrieved successfully",
+    "data": {
+      "total": 0,
+      "count": 0,
+      "per_page": 50,
+      "current_page": 1,
+      "total_pages": 1,
+      "last_page": 1,
+      "data": []
+    }
+  },
+  "representativePageExcerpt": {
+    "code": 200,
+    "success": 1,
+    "status": 1,
+    "errors": null,
+    "message": "Competition approved Players retrieved successfully",
+    "data": {
+      "total": 63,
+      "count": 50,
+      "per_page": 50,
+      "current_page": 1,
+      "total_pages": 2,
+      "last_page": 2,
+      "data": [
+        {
+          "id": 3,
+          "name": "Demo Player 01",
+          "image": "https://assets.example/player-01.jpg",
+          "city": "Cairo",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": 1,
+          "cue_rank": 1
+        },
+        {
+          "id": 4,
+          "name": "A Very Long Player Name Used for Responsive Layout Review",
+          "image": null,
+          "city": null,
+          "country": null,
+          "international_rank": 0,
+          "cue_rank": null
+        },
+        {
+          "id": 5,
+          "name": "Player Three",
+          "image": null,
+          "city": "Giza",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": null,
+          "cue_rank": 14
+        }
+      ]
+    }
+  },
+  "page2Example": {
+    "code": 200,
+    "success": 1,
+    "status": 1,
+    "errors": null,
+    "message": "Competition approved Players retrieved successfully",
+    "data": {
+      "total": 63,
+      "count": 13,
+      "per_page": 50,
+      "current_page": 2,
+      "total_pages": 2,
+      "last_page": 2,
+      "data": [
+        {
+          "id": 66,
+          "name": "Page Two Player",
+          "image": null,
+          "city": "Alexandria",
+          "country": {
+            "id": 68,
+            "name": "Egypt",
+            "iso2": "EG",
+            "flag_emoji": "🇪🇬"
+          },
+          "international_rank": null,
+          "cue_rank": 0
+        }
+      ]
+    }
+  },
+  "note": "The page excerpts show representative rows; count and pagination metadata are illustrative and the frontend loads every page, then filters locally.",
+  "approvedRosterAtCapacity": {
+    "note": "Pair with waiting-registration-capacity-full.json: 8 approved of max_players=8. Pending registrations are not visible in this public endpoint.",
+    "response": {
+      "code": 200,
+      "success": 1,
+      "status": 1,
+      "errors": null,
+      "message": "Competition approved Players retrieved successfully",
+      "data": {
+        "total": 8,
+        "count": 8,
+        "per_page": 50,
+        "current_page": 1,
+        "total_pages": 1,
+        "last_page": 1,
+        "data": [
+          {
+            "id": 201,
+            "name": "Capacity Player 01",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 1,
+            "cue_rank": 1
+          },
+          {
+            "id": 202,
+            "name": "Capacity Player 02",
+            "image": null,
+            "city": null,
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 2,
+            "cue_rank": 2
+          },
+          {
+            "id": 203,
+            "name": "Capacity Player 03",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 3,
+            "cue_rank": 3
+          },
+          {
+            "id": 204,
+            "name": "Capacity Player 04",
+            "image": null,
+            "city": null,
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": 4,
+            "cue_rank": 4
+          },
+          {
+            "id": 205,
+            "name": "Capacity Player 05",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": null,
+            "cue_rank": 5
+          },
+          {
+            "id": 206,
+            "name": "Capacity Player 06",
+            "image": null,
+            "city": null,
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": null,
+            "cue_rank": 6
+          },
+          {
+            "id": 207,
+            "name": "Capacity Player 07",
+            "image": null,
+            "city": "Cairo",
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": null,
+            "cue_rank": 7
+          },
+          {
+            "id": 208,
+            "name": "Capacity Player 08",
+            "image": null,
+            "city": null,
+            "country": {
+              "id": 68,
+              "name": "Egypt",
+              "iso2": "EG",
+              "flag_emoji": "🇪🇬"
+            },
+            "international_rank": null,
+            "cue_rank": 0
+          }
+        ]
+      }
+    }
+  }
+}

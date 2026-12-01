@@ -1,0 +1,73 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "Competitions retrieved successfully",
+  "data": {
+    "total": 2,
+    "count": 2,
+    "per_page": 12,
+    "current_page": 1,
+    "total_pages": 1,
+    "last_page": 1,
+    "data": [
+      {
+        "id": 15,
+        "type": "league",
+        "name": "CueArena Round Robin E2E Test — 4 Players",
+        "description": "A four-player Round Robin development League for end-to-end testing. Players register individually; fixtures will be generated after all four are approved.",
+        "cover": "http://localhost:7000/uploads/competitions/covers/gDYAgNbF5zkqPmYgwF27aVmL57mfAmcT4K03FaIP.png",
+        "country": {
+          "id": 68,
+          "name": "Egypt",
+          "iso2": "EG",
+          "flag_emoji": "🇪🇬"
+        },
+        "city": "Cairo",
+        "status": "published",
+        "process_status": "completed",
+        "format": "round_robin",
+        "game_type": "Pool",
+        "discipline": "10-Ball",
+        "race_to": 2,
+        "max_players": 4,
+        "start_date": "2026-10-29",
+        "end_date": "2026-11-05",
+        "registration_deadline": "2026-10-27",
+        "entry_fee": "0.00",
+        "prize_pool": "0.00",
+        "currency": "GBP",
+        "is_featured": false
+      },
+      {
+        "id": 11,
+        "type": "league",
+        "name": "EG League",
+        "description": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation an...",
+        "cover": "http://localhost:7000/uploads/competitions/covers/AMchIhm0W0cgpRQ9gRiCYyuayw8iJqRueIR3vqzZ.png",
+        "country": {
+          "id": 68,
+          "name": "Egypt",
+          "iso2": "EG",
+          "flag_emoji": "🇪🇬"
+        },
+        "city": "Cairo",
+        "status": "published",
+        "process_status": "in_progress",
+        "format": "round_robin",
+        "game_type": "Pool",
+        "discipline": "10-Ball",
+        "race_to": null,
+        "max_players": 40,
+        "start_date": "2026-10-20",
+        "end_date": "2026-10-30",
+        "registration_deadline": "2026-10-16",
+        "entry_fee": "50.00",
+        "prize_pool": "1000.00",
+        "currency": "EUR",
+        "is_featured": false
+      }
+    ]
+  }
+}

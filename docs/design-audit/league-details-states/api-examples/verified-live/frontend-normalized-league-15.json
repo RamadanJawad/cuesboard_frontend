@@ -1,0 +1,290 @@
+{
+  "evidence": "VERIFIED LIVE DATA — normalized client shape derived from sanitized GET captures; mapped locally, not a raw API response.",
+  "sourceFiles": [
+    "league-15-detail.json",
+    "league-15-matches.json",
+    "league-15-standings.json"
+  ],
+  "detail": {
+    "id": 15,
+    "type": "league",
+    "name": "CueArena Round Robin E2E Test — 4 Players",
+    "coverImage": "http://localhost:7000/uploads/competitions/covers/gDYAgNbF5zkqPmYgwF27aVmL57mfAmcT4K03FaIP.png",
+    "tagline": "A four-player Round Robin development League for end-to-end testing. Players register individually; fixtures will be generated after all four are approved.",
+    "official": false,
+    "countryCode": "eg",
+    "processStatus": "completed",
+    "status": "completed",
+    "startDate": "2026-10-29",
+    "endDate": "2026-11-05",
+    "location": "Cairo, Egypt",
+    "country": "Egypt",
+    "venueSummary": "Corner Pocket Sports Club",
+    "playerCount": null,
+    "maxPlayers": 4,
+    "format": "Round Robin",
+    "rounds": 3,
+    "gameType": "Pool · 10-Ball",
+    "discipline": "10-Ball",
+    "entryFee": "0.00",
+    "prizePool": "0.00",
+    "currency": "GBP",
+    "approvalRequired": true,
+    "registrationType": "Open Registration",
+    "registrationOpen": false,
+    "organizer": {
+      "name": "CueArena Club",
+      "country": "Egypt",
+      "flag": "eg",
+      "logo": ""
+    },
+    "overview": {
+      "venues": [
+        {
+          "id": 1,
+          "name": "Corner Pocket Sports Club",
+          "city": "London",
+          "country": "Aruba",
+          "address": "1 Example Street",
+          "lat": null,
+          "lng": null,
+          "tables": 12,
+          "description": "",
+          "image": ""
+        }
+      ],
+      "schedule": {
+        "seasonName": "Round Robin E2E — Oct/Nov 2026",
+        "startDate": "2026-10-29",
+        "endDate": "2026-11-05",
+        "matchDays": [
+          "Tue",
+          "Thu"
+        ],
+        "matchStartTime": "18:00",
+        "matchTimes": [
+          "18:00",
+          "21:00"
+        ],
+        "timezone": "UTC",
+        "frequency": "Weekly",
+        "breakWeeks": 0
+      },
+      "format": {
+        "gameType": "Pool · 10-Ball",
+        "leagueFormat": "Round Robin",
+        "rounds": 3,
+        "ruleset": "World Pool Rules",
+        "raceTo": 2,
+        "pointsSystem": "win = 2, loss = 0",
+        "maxPlayers": 4,
+        "registrationType": "Open Registration",
+        "joinApproval": "Organizer approval required",
+        "rulesSummary": "Pool 10-Ball using World Pool Rules. Matches are Race to 2 racks with Winner Break. The format is a single Round Robin: each approved player faces every other approved player once across three organizational rounds. Fixtures will be generated after the organizer approves all four players."
+      },
+      "additionalDetails": {
+        "entryFee": "0.00",
+        "prizePool": "0.00",
+        "currency": "GBP",
+        "prizeNote": "No prize pool for this test league.",
+        "visibility": "public",
+        "welcomeMessage": "Welcome to the CueArena four-player Round Robin test League. Register to participate; the organizer will approve players before fixtures are generated.",
+        "notes": "Welcome to the CueArena four-player Round Robin test League. Register to participate; the organizer will approve players before fixtures are generated.",
+        "socialLinks": [],
+        "email": "",
+        "supportContact": "test@example.com",
+        "streamUrl": "",
+        "documents": [],
+        "tags": [],
+        "dressType": "Smart casual",
+        "refundPolicy": "Registration is free. No payment or refund is due for this League.",
+        "playerRequirements": ""
+      },
+      "registration": {
+        "type": "Open Registration",
+        "approval": "Organizer approval required",
+        "open": false,
+        "opensAt": "2026-10-17",
+        "closesAt": "2026-10-27",
+        "maxPlayers": 4
+      },
+      "standings": [],
+      "rules": "Pool 10-Ball using World Pool Rules. Matches are Race to 2 racks with Winner Break. The format is a single Round Robin: each approved player faces every other approved player once across three organizational rounds. Fixtures will be generated after the organizer approves all four players.",
+      "notes": "Welcome to the CueArena four-player Round Robin test League. Register to participate; the organizer will approve players before fixtures are generated.",
+      "documents": []
+    },
+    "players": [],
+    "standings": [],
+    "matches": []
+  },
+  "resources": {
+    "matches": {
+      "items": [
+        {
+          "id": 840,
+          "matchNumber": 1,
+          "roundNumber": 1,
+          "status": "completed",
+          "player1": {
+            "id": 3,
+            "name": "Demo Player 01",
+            "image": "",
+            "city": "Cairo",
+            "country": "Egypt",
+            "countryCode": "eg",
+            "flag": "🇪🇬",
+            "internationalRank": 1,
+            "cueRank": 1
+          },
+          "player2": {
+            "id": 6,
+            "name": "Demo Player 04",
+            "image": "",
+            "city": "Mansoura",
+            "country": "Egypt",
+            "countryCode": "eg",
+            "flag": "🇪🇬",
+            "internationalRank": 4,
+            "cueRank": 4
+          },
+          "player1Id": 3,
+          "player2Id": 6,
+          "winnerId": 3,
+          "hasRecordedScore": true,
+          "resultType": "recorded_units",
+          "score1": 2,
+          "score2": 0,
+          "scheduledAt": null,
+          "timezone": "UTC",
+          "venueName": "",
+          "venueCity": "",
+          "tableNumber": null
+        },
+        {
+          "id": 841,
+          "matchNumber": 2,
+          "roundNumber": 1,
+          "status": "completed",
+          "player1": {
+            "id": 4,
+            "name": "Demo Player 02",
+            "image": "",
+            "city": "Alexandria",
+            "country": "Egypt",
+            "countryCode": "eg",
+            "flag": "🇪🇬",
+            "internationalRank": 2,
+            "cueRank": 2
+          },
+          "player2": {
+            "id": 5,
+            "name": "Demo Player 03",
+            "image": "",
+            "city": "Giza",
+            "country": "Egypt",
+            "countryCode": "eg",
+            "flag": "🇪🇬",
+            "internationalRank": 3,
+            "cueRank": 3
+          },
+          "player1Id": 4,
+          "player2Id": 5,
+          "winnerId": 5,
+          "hasRecordedScore": true,
+          "resultType": "recorded_units",
+          "score1": 1,
+          "score2": 2,
+          "scheduledAt": null,
+          "timezone": "UTC",
+          "venueName": "",
+          "venueCity": "",
+          "tableNumber": null
+        }
+      ],
+      "pagination": {
+        "total": 6,
+        "perPage": 50,
+        "currentPage": 1,
+        "totalPages": 1
+      }
+    },
+    "standings": {
+      "items": [
+        {
+          "id": 3,
+          "playerId": 3,
+          "rank": 1,
+          "name": "Demo Player 01",
+          "image": "",
+          "played": 3,
+          "wins": 2,
+          "losses": 1,
+          "points": 4,
+          "unitsWon": 2,
+          "unitsLost": 0,
+          "unitDifference": 2,
+          "scoredMatches": 1,
+          "unscoredCompletedMatches": 2,
+          "unitStatisticsComplete": false
+        },
+        {
+          "id": 5,
+          "playerId": 5,
+          "rank": 2,
+          "name": "Demo Player 03",
+          "image": "",
+          "played": 3,
+          "wins": 2,
+          "losses": 1,
+          "points": 4,
+          "unitsWon": 2,
+          "unitsLost": 1,
+          "unitDifference": 1,
+          "scoredMatches": 1,
+          "unscoredCompletedMatches": 2,
+          "unitStatisticsComplete": false
+        },
+        {
+          "id": 6,
+          "playerId": 6,
+          "rank": 3,
+          "name": "Demo Player 04",
+          "image": "",
+          "played": 3,
+          "wins": 2,
+          "losses": 1,
+          "points": 4,
+          "unitsWon": 0,
+          "unitsLost": 2,
+          "unitDifference": -2,
+          "scoredMatches": 1,
+          "unscoredCompletedMatches": 2,
+          "unitStatisticsComplete": false
+        },
+        {
+          "id": 4,
+          "playerId": 4,
+          "rank": 4,
+          "name": "Demo Player 02",
+          "image": "",
+          "played": 3,
+          "wins": 0,
+          "losses": 3,
+          "points": 0,
+          "unitsWon": 1,
+          "unitsLost": 2,
+          "unitDifference": -1,
+          "scoredMatches": 1,
+          "unscoredCompletedMatches": 2,
+          "unitStatisticsComplete": false
+        }
+      ],
+      "pagination": {
+        "total": 4,
+        "perPage": 50,
+        "currentPage": 1,
+        "totalPages": 1
+      }
+    }
+  }
+}

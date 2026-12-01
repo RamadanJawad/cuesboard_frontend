@@ -1,0 +1,171 @@
+{
+  "code": 200,
+  "success": 1,
+  "status": 1,
+  "errors": null,
+  "message": "Competition retrieved successfully",
+  "data": {
+    "id": 9002,
+    "organizer_id": 4,
+    "organizer": {
+      "id": 4,
+      "name": "CueArena Club",
+      "logo": "https://assets.example/organizer-logo.png"
+    },
+    "type": "tournament",
+    "name": "CueArena Open — Optional Information",
+    "description": "A longer tournament description. This synthetic record includes multiple supported public data groups while keeping contact details on example domains only.",
+    "cover": "https://assets.example/competition-cover.webp",
+    "country": {
+      "id": 68,
+      "name": "Egypt",
+      "iso2": "EG",
+      "iso3": "EGY",
+      "flag_emoji": "🇪🇬"
+    },
+    "city": "Cairo",
+    "visibility": "public",
+    "status": "published",
+    "process_status": "waiting_registration",
+    "is_featured": false,
+    "game_type": "Pool",
+    "discipline": "10-Ball",
+    "ruleset": "World Pool Rules",
+    "format": "double_elimination",
+    "win_condition_type": "best_of",
+    "race_to": null,
+    "best_of": 9,
+    "rounds": null,
+    "points_system": null,
+    "handicap": false,
+    "division": "All Levels",
+    "break_format": "alterante_break",
+    "max_players": 8,
+    "start_date": "2027-05-12",
+    "end_date": "2027-05-14",
+    "registration_start_date": "2027-05-01",
+    "registration_deadline": "2027-05-10",
+    "timezone": "Africa/Cairo",
+    "check_in_time": "09:00:00",
+    "first_match_time": "10:00:00",
+    "last_match_time": "18:00:00",
+    "checkout_time": "19:00:00",
+    "estimated_match_value": 1,
+    "estimated_match_type": "hour",
+    "registration_type": "invite_only",
+    "approval_required": true,
+    "entry_fee": "125.00",
+    "prize_pool": "1000.00",
+    "currency": "EGP",
+    "prize_notes": "Awards announced at the closing ceremony.",
+    "refund_policy": "Refunds are available before the registration deadline.",
+    "rules": "World Pool Rules\nDress code applies\n• Players must check in before their first match.",
+    "dress_type": "Smart casual",
+    "welcome_message": "Welcome to CueArena Open.",
+    "contact_email": "events@cuearena.example",
+    "support_contact": "CueArena Support",
+    "stream_url": "https://stream.example/cuearena-open",
+    "season_name": null,
+    "match_days": null,
+    "match_frequency": null,
+    "break_weeks": null,
+    "primary_venue_id": 41,
+    "primary_venue": {
+      "id": 41,
+      "name": "Corner Pocket Sports Club",
+      "city": "Cairo",
+      "address": "1 Example Street",
+      "table_count": 12,
+      "latitude": "30.0444000",
+      "longitude": "31.2357000",
+      "country": {
+        "name": "Egypt",
+        "iso2": "EG"
+      }
+    },
+    "venues": [
+      {
+        "id": 41,
+        "name": "Corner Pocket Sports Club",
+        "city": "Cairo",
+        "address": "1 Example Street",
+        "table_count": 12,
+        "country": {
+          "name": "Egypt",
+          "iso2": "EG"
+        },
+        "notes": "Main floor",
+        "latitude": "30.0444000",
+        "longitude": "31.2357000"
+      },
+      {
+        "id": 42,
+        "name": "CueArena Annex",
+        "city": "Giza",
+        "address": null,
+        "table_count": 6,
+        "country": {
+          "name": "Egypt",
+          "iso2": "EG"
+        },
+        "notes": null
+      }
+    ],
+    "tags": [
+      {
+        "id": 21,
+        "name": "Competitive"
+      },
+      {
+        "id": 22,
+        "name": "Weekend"
+      },
+      {
+        "id": 23,
+        "name": "Open Championship"
+      },
+      {
+        "id": 24,
+        "name": "Cairo Pool Association"
+      },
+      {
+        "id": 25,
+        "name": "10-Ball"
+      },
+      {
+        "id": 26,
+        "name": "International Invitational"
+      },
+      {
+        "id": 27,
+        "name": "Development Event"
+      },
+      {
+        "id": 28,
+        "name": "Advanced Division"
+      },
+      {
+        "id": 29,
+        "name": "Summer Season"
+      },
+      {
+        "id": 30,
+        "name": "CueArena Community Cup"
+      },
+      {
+        "id": 31,
+        "name": "Long Label For Designer Stress Testing And Responsive Wrapping"
+      },
+      {
+        "id": 32,
+        "name": "A Second Extremely Long Tag Name That Could Wrap Across Multiple Lines"
+      }
+    ],
+    "documents": [],
+    "social_links": [
+      "https://cuearena.example/open",
+      "https://social.example/cuearena-open"
+    ],
+    "player_requirements": "Approved Player profile required."
+  }
+}
